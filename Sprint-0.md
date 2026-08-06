@@ -43,16 +43,21 @@ En caso de que haya despliegue:
 ## Requisitos funcionales 
 | Requisitos funcionales | Descripción |
 | :--- | :--- |
-| **RF-01** | Placeholder descripción |
-| **RF-02** | Placeholder descripción |
-| **RF-03** | Placeholder descripción |
-| **RF-04** | Placeholder descripción |
-| **RF-05** | Placeholder descripción |
-| **RF-06** | Placeholder descripción |
-| **RF-07** | Placeholder descripción |
-| **RF-08** | Placeholder descripción |
-| **RF-09** | Placeholder descripción |
-| **RF-10** | Placeholder descripción |
+| **RF-01** Visualización del catálogo | El sistema deberá permitir a los visitantes consultar el catálogo de paquetes turísticos disponibles, mostrando la información básica de cada plan. |
+| **RF-02** Consulta del detalle de un paquete | El sistema deberá permitir al usuario visualizar la información detallada de un paquete turístico seleccionado. |
+| **RF-03** Registro de solicitudes de información | El sistema deberá permitir que un visitante diligencie un formulario de contacto asociado a un paquete turístico para solicitar información o una cotización. |
+| **RF-04** Almacenamiento de clientes potenciales | El sistema deberá registrar automáticamente la información suministrada por el usuario como un nuevo cliente potencial (Lead).|
+| **RF-05** Asignación automática de leads | El sistema deberá asignar automáticamente cada nuevo Lead a un asesor disponible según la estrategia de asignación definida por la empresa (por ejemplo, rotación o distribución equitativa). |
+| **RF-06** Notificación de nuevos leads | El sistema deberá notificar al asesor correspondiente cuando se le haya asignado un nuevo Lead. |
+| **RF-07** Autenticación de usuarios | El sistema deberá permitir que los asesores inicien sesión mediante credenciales para acceder al panel administrativo. |
+| **RF-08** Consulta de leads asignados | El sistema deberá permitir que cada asesor consulte únicamente los Leads que le han sido asignados. |
+| **RF-09** Actualización del estado de un Lead | El sistema deberá permitir que el asesor actualice el estado de un Lead durante el proceso comercial. |
+| **RF-10** Consulta de información del cliente | El sistema deberá permitir que el asesor consulte la información registrada del cliente potencial. |
+| **RF-11** Registro de observaciones | El sistema deberá permitir que el asesor agregue observaciones o comentarios sobre cada Lead. |
+| **RF-12** Registro de ventas | El sistema deberá permitir marcar un Lead como venta concretada y registrar la información básica de la venta. |
+| **RF-13** Panel de seguimiento | El sistema deberá mostrar a cada asesor un panel con un resumen de: Leads nuevos, Leads en seguimiento, Ventas concretadas, Ventas perdidas |
+| **RF-14** Actualización en tiempo real | l sistema deberá actualizar automáticamente el panel de los asesores cuando se registre un nuevo Lead o cambie el estado de uno existente, sin necesidad de recargar la página. |
+| **RF-15** Gestión de usuarios (Administrador) | El sistema deberá permitir a un administrador crear, editar, activar o desactivar cuentas de asesores. |
 
 ## Análisis de la competencia 
 Placeholder de texto
