@@ -1,5 +1,15 @@
 # Sección 1: Generalidades del proyecto
-placeholder de texto
+## Descripción del problema: 
+El problema que se busca resolver es la fragmentación de datos y operaciones. El actual catalogo funciona como una muestra de los planes que la empresa ofrece, más deja que los asesores se encarguen de la captura de datos y seguimiento de ventas manualmente por medio del uso de un Excel, que aunque útil, puede ocasionar que los errores humanos y la falta de sincronización causen que ventas potenciales no se concreten. Se busca reducir el trabajo del asesor en la captura de datos y seguimiento de ventas, así como evitarle la molestia al cliente interesado de ser redirigido a Whatsapp (¿Qué propósito tiene el catalogo actual entonces si la venta se concreta 100% por Whatsapp?) 
+
+## Personas y roles del proyecto
+| Miembros del equipo | Rol |
+| ------------ | ------------ |
+| Marbin Rivera | Scrum Master, Backend      |
+| Juan Esteban Peña Rojas     | Por definir     |
+| Diego Sandoval | Por Definir |
+| Juan Jose Restrepo | Por definir
+| Camilo Moreno | Por definir |
 
 ---
 
