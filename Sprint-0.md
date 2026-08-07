@@ -32,10 +32,43 @@ En caso de que haya despliegue:
 | Asesor | Recibir potenciales ventas, actualizar estado de venta|
 
 ## Descripción del proceso de interacción
- Placholder de texto
+El sistema tiene tres tipos de usuario, cada uno con un flujo de interacción distinto:
 
+**Cliente (visitante de la web)**
+1. Ingresa a la página de Vacaciones con Clase y navega el catálogo de paquetes turísticos.
+2. Consulta el detalle de un paquete de interés (destino, fechas, precio de referencia, incluidos).
+3. En vez de ser redirigido a WhatsApp (flujo actual), diligencia el formulario de cotización con destino, fechas, presupuesto y datos de contacto.
+4. El sistema registra automáticamente esta información como un Lead nuevo, sin que el cliente ni ningún asesor tengan que digitar nada manualmente.
+5. Es contactado posteriormente por el asesor que le fue asignado, a través del canal que este defina (llamada, WhatsApp, correo).
+
+**Asesor comercial**
+1. Inicia sesión en el panel administrativo de la app de gestión (RF-07).
+2. Recibe una notificación cuando el sistema le asigna automáticamente un nuevo Lead (RF-05, RF-06).
+3. Consulta el detalle del Lead y del cliente, incluyendo el historial migrado desde el Excel si aplica (RF-08, RF-10).
+4. Da seguimiento al Lead: actualiza su estado durante el proceso comercial (nuevo → contactado → en negociación → venta concretada / venta perdida) y agrega observaciones (RF-09, RF-11).
+5. Si la negociación se cierra, registra la venta (RF-12).
+6. Consulta su panel de seguimiento con el resumen de leads nuevos, en seguimiento, ventas concretadas y ventas perdidas, el cual se actualiza en tiempo real sin recargar la página (RF-13, RF-14).
+
+**Administrador**
+1. Inicia sesión en el panel administrativo con permisos elevados.
+2. Crea, edita, activa o desactiva cuentas de asesores (RF-15).
+3. Tiene visibilidad global sobre los leads y ventas de todos los asesores, a diferencia del asesor, que solo ve los suyos.
+
+Flujo general resumido:
+Cliente navega catálogo → diligencia formulario → sistema crea Lead → sistema asigna Lead a un asesor → asesor da seguimiento y actualiza estado → venta concretada / perdida → panel y dashboard se actualizan en tiempo real
 ## Glosario de terminos
- Placeholder de texto
+| Término | Definición |
+| ------ | ------ |
+| Lead | Cliente potencial que ha manifestado interés en un paquete turístico al diligenciar el formulario de cotización, y que aún no se ha convertido en una venta. |
+| Asesor | Colaborador de Vacaciones con Clase encargado de dar seguimiento comercial a los leads asignados hasta cerrar la venta o descartarlos. |
+| Asignación automática | Proceso mediante el cual el sistema distribuye cada nuevo lead entre los asesores disponibles de forma automática (por ejemplo, por rotación), sin intervención manual. |
+| Estado del lead | Etapa del proceso comercial en la que se encuentra un lead (p. ej. nuevo, contactado, en negociación, venta concretada, venta perdida). |
+| Panel de seguimiento / Dashboard | Vista dentro de la app de gestión que resume, para un asesor o para el administrador, la cantidad de leads nuevos, en seguimiento, ventas concretadas y ventas perdidas. |
+| Formulario de cotización | Formulario embebido en la página web real de VCC que reemplaza el botón "Contáctanos" (que hoy solo abre WhatsApp) y captura destino, fechas, presupuesto y datos de contacto del cliente. |
+| Migración de datos | Proceso de traspaso, por una única vez, del historial de clientes que hoy existe en el Excel de la empresa hacia la base de datos propia del sistema, como punto de partida. |
+| Actualización en tiempo real | Capacidad del sistema de reflejar cambios (nuevo lead, cambio de estado) en el panel de los asesores sin que estos deban recargar la página, implementada mediante Django Channels. |
+| Panel administrativo | Módulo de la app de gestión al que acceden asesores y administrador, distinto del catálogo público que ve el cliente. |
+| Isla de datos | Término usado en el diagnóstico para describir una herramienta que almacena información pero no está conectada con el resto del flujo de la empresa (p. ej. el motor externo de vuelos/hoteles actual). |
 
 ---
 
@@ -59,8 +92,17 @@ En caso de que haya despliegue:
 | **RF-14** Actualización en tiempo real | l sistema deberá actualizar automáticamente el panel de los asesores cuando se registre un nuevo Lead o cambie el estado de uno existente, sin necesidad de recargar la página. |
 | **RF-15** Gestión de usuarios (Administrador) | El sistema deberá permitir a un administrador crear, editar, activar o desactivar cuentas de asesores. |
 
-## Análisis de la competencia 
-Placeholder de texto
+## Análisis de la competencia
+Se identificaron tres aplicaciones que ofrecen funcionalidades similares a la solución planteada (captura de leads vía formulario + gestión/seguimiento comercial):
+
+| Aplicación | Empresa | Costo aproximado | Diferenciador de nuestra solución |
+| ------ | ------ | ------ | ------ |
+| Bitrix24 | Bitrix Inc. | Plan gratuito disponible (usuarios ilimitados, funciones básicas); planes pagos desde ~US$40-69/mes para 5 usuarios | Bitrix24 es una suite genérica todo-en-uno (CRM + proyectos + RRHH + videollamadas) que VCC ya usa parcialmente y que, según el propio diagnóstico, no está integrada con el catálogo web real ni con el formulario de contacto. Nuestra solución nace conectada directamente al sitio web de VCC (reemplaza el botón "Contáctanos") y a un dashboard hecho a la medida del flujo comercial de la empresa, sin la complejidad ni curva de aprendizaje de una suite genérica. |
+| HubSpot CRM | HubSpot Inc. | CRM básico gratuito (funciones limitadas: 1 pipeline, notificaciones limitadas); planes pagos desde ~US$15-50/usuario/mes | HubSpot es una plataforma robusta pero pensada para marketing y ventas B2B a gran escala, con costos que escalan rápido por usuario y por contactos. Nuestra solución no tiene costo de licenciamiento recurrente por usuario, se ajusta 1:1 a los campos y estados del proceso de venta de paquetes turísticos, y no requiere pagar por funcionalidades que VCC no necesita (marketing automation, CMS, etc.). |
+| Zoho CRM | Zoho Corporation | Plan gratuito limitado a 3 usuarios; planes pagos desde ~US$14/usuario/mes | Zoho también es un CRM genérico de propósito general, con el plan gratuito limitado en número de usuarios (insuficiente para el equipo de asesores de VCC) y sin integración nativa con la web actual de la empresa. Nuestra solución no tiene tope de usuarios, se integra directamente con el catálogo existente y automatiza la asignación de leads sin necesidad de configurar workflows genéricos. |
+
+Ventaja competitiva general: a diferencia de estas tres herramientas, que son productos genéricos de mercado que VCC tendría que adaptar y pagar por usuario, la solución propuesta ataca puntualmente el hallazgo del diagnóstico (fragmentación entre el catálogo web, WhatsApp, Excel y el motor de reservas externo), integrándose directamente con el sitio real de la empresa y migrando el histórico existente, sin licenciamiento recurrente ni funcionalidades sobrantes.
+
 
 ---
 
