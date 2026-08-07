@@ -107,7 +107,10 @@ Ventaja competitiva general: a diferencia de estas tres herramientas, que son pr
 ---
 
 # Sección 3: User Story Mapping y Backlog del producto
-placeholder de texto
+## Story Mapping
+![Story Mapping Image](
+<img width="1395" height="841" alt="3 1 User Story Map" src="https://github.com/user-attachments/assets/faf1cfa8-f220-414a-8c28-4e02eaa6e597" />
+)
 
 ---
 
