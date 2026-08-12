@@ -231,9 +231,18 @@ Representa al usuario encargado de gestionar las solicitudes o leads, realizar e
 
 - Un **Plan** puede estar asociado a múltiples **Solicitudes / Leads**. 
 
-![alt](<img width="1600" height="1552" alt="DiagramaArquitectura" src="https://github.com/user-attachments/assets/5842f36f-e1f1-4dbe-ab92-ed999906edac" />)
+<img width="1600" height="1552" alt="DiagramaArquitectura" src="https://github.com/user-attachments/assets/4537219a-11d2-4fdc-bc8a-080bd9f68434" />
+
 
 ---
+
+# 4. Descripción de los Componentes
+
+
+# 5. Diagrama de Componentes del Sistema
+
+
+
 
 # Diseño de Interfaces
 
