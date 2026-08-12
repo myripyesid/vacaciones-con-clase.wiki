@@ -248,6 +248,7 @@ Representa al usuario encargado de gestionar las solicitudes o leads, realizar e
 
 # 5. Diagrama de Componentes del Sistema
 
+<img width="1143" height="760" alt="Diagrama de componentes" src="https://github.com/user-attachments/assets/6efcbdbb-4907-427d-8e0a-2414f6c17367" />
 
 
 
