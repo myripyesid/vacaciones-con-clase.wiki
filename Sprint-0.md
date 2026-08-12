@@ -148,9 +148,13 @@ Los usuarios fueron familiares de uno de los integrantes del proyecto y no tení
 | Caso | Acción del usuario | Resultado esperado | Resultado |
 
  CP-01:  Entrar al catálogo y buscar un plan | El usuario puede visualizar los planes disponibles |  Aprobado |
+
  CP-02:  Seleccionar un plan | Se muestra la información del plan |  Aprobado |
+
  CP-03:  Seleccionar la opción para solicitar información | Se abre el formulario de solicitud |  Aprobado |
+
  CP-04:  Completar y enviar el formulario | Se muestra una confirmación de solicitud |  Aprobado |
+
  CP-05:  Entrar como asesor y consultar un Lead | El asesor puede visualizar la información del Lead y su estado |  Aprobado |
 
 ### Resultado de la prueba
