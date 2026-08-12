@@ -238,6 +238,8 @@ Representa al usuario encargado de gestionar las solicitudes o leads, realizar e
 
 # 4. Descripción de los Componentes
 
+## Componentes del sistema
+
 | Componente | Tecnología | Función | Se comunica con |
 | :--- | :--- | :--- | :--- |
 | **1. Formulario Web (Frontend público)** | React (Vite) + Tailwind CSS | Punto de entrada para clientes. Permite explorar el catálogo de planes turísticos, ver detalles/filtrar destinos y diligenciar el formulario de solicitud de información (épicas HE-01 y HE-02). Es responsive, sin necesidad de autenticación. | API REST vía peticiones HTTPS (JSON). |
@@ -246,7 +248,6 @@ Representa al usuario encargado de gestionar las solicitudes o leads, realizar e
 | **4. Servicio de Tiempo Real** | Socket.io (integrado sobre el mismo servidor Express) | Emite eventos en vivo hacia la App de Gestión cuando ocurre un cambio relevante: creación de un lead nuevo (HU-26) o actualización de estado de una oportunidad (HU-27), sin que el asesor tenga que refrescar la página. | API REST y el servidor Express que lo aloja. |
 | **5. Base de Datos** | PostgreSQL | Almacenamiento centralizado y relacional de las entidades del dominio: Cliente, Plan, Solicitud, Lead, Asesor, Venta. Garantiza integridad referencial (ej. un Lead siempre pertenece a un Cliente y puede estar asignado a un Asesor). | API REST, mediante queries SQL. |
 | **6. Integración con WhatsApp** | Enlace wa.me con mensaje prellenado (deep link), generado dinámicamente por el frontend con los datos del lead | Permite al asesor iniciar la conversación con el cliente desde la App de Gestión (HU-17). | App de Gestión (generación del enlace en el cliente). |
-
 
 # 5. Diagrama de Componentes del Sistema
 
