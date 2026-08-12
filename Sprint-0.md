@@ -113,7 +113,125 @@ Ventaja competitiva general: a diferencia de estas tres herramientas, que son pr
 ---
 
 # Diseño de la arquitectura
-placeholder de texto
+
+
+# 1. Alcance del MVP 
+
+ 
+
+El **MVP de Vacaciones con Clase** tiene como objetivo digitalizar y centralizar el proceso de captación y seguimiento de clientes interesados en los planes turísticos de la agencia. 
+
+ 
+
+## Funcionalidades incluidas 
+
+ 
+
+- **Catálogo de planes turísticos:** visualización de los planes disponibles. 
+
+- **Registro de clientes:** formulario para capturar los datos del cliente interesado. 
+
+- **Asociación con el plan:** registro del plan turístico en el que está interesado el cliente. 
+
+- **Centralización de información:** almacenamiento de los datos en una base de datos. 
+
+- **Gestión de oportunidades:** consulta de los clientes interesados por parte de los asesores. 
+
+- **Seguimiento:** actualización del estado de las oportunidades de venta. 
+
+ 
+
+## Fuera del alcance del MVP 
+
+ 
+
+Las funcionalidades adicionales que no sean necesarias para validar este flujo principal se desarrollarán en futuras versiones. 
+
+ 
+
+# 2. Dimensiones del sistema y requisitos no funcionales 
+
+ 
+
+## Dimensiones del sistema 
+
+ 
+
+| Dimensión | Valor esperado | 
+
+|---|---| 
+
+| Usuarios del catálogo | Hasta 100 usuarios consultando simultáneamente los planes turísticos. | 
+
+| Clientes potenciales | Sin límite fijo de registros. La capacidad estará condicionada por los recursos disponibles del servidor y la infraestructura utilizada para PostgreSQL. | 
+
+| Usuarios administrativos | Hasta 10 asesores gestionando clientes potenciales. | 
+
+| Tiempo de respuesta | Máximo de 2 segundos para las operaciones principales bajo condiciones normales. | 
+
+| Peticiones por segundo | Hasta 10 peticiones por segundo en condiciones normales de operación. | 
+
+| Crecimiento de datos | El sistema deberá permitir el crecimiento progresivo de clientes potenciales, planes y oportunidades de venta. | 
+
+ 
+
+# 3. Modelado del dominio 
+
+ 
+
+El dominio del sistema está compuesto por las entidades principales que participan en el proceso de captación y gestión de clientes interesados en los planes turísticos. 
+
+ 
+
+## Entidades principales 
+
+ 
+
+### Plan 
+
+ 
+
+Representa los planes turísticos ofrecidos por la agencia. Contiene la información necesaria para que los clientes puedan conocer las opciones disponibles. 
+
+ 
+
+### Cliente 
+
+ 
+
+Representa a la persona que proporciona sus datos mediante el formulario de interés y que puede convertirse en un cliente de la agencia. 
+
+ 
+
+### Solicitud / Lead 
+
+ 
+
+Representa el interés de un cliente en un plan turístico. Permite registrar la solicitud y realizar el seguimiento correspondiente durante el proceso de venta. 
+
+ 
+
+### Asesor 
+
+ 
+
+Representa al usuario encargado de gestionar las solicitudes o leads, realizar el seguimiento de los clientes y actualizar la información relacionada con las oportunidades de venta. 
+
+ 
+
+## Relaciones entre las entidades 
+
+ 
+
+- Un **Cliente** puede realizar una o varias **Solicitudes / Leads**. 
+
+- Una **Solicitud / Lead** corresponde a un **Plan** de interés. 
+
+- Un **Asesor** gestiona las **Solicitudes / Leads** asignadas. 
+
+- Un **Plan** puede estar asociado a múltiples **Solicitudes / Leads**. 
+
+![alt](<img width="1600" height="1552" alt="DiagramaArquitectura" src="https://github.com/user-attachments/assets/5842f36f-e1f1-4dbe-ab92-ed999906edac" />)
 
 ---
 
