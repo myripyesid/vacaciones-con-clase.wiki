@@ -118,4 +118,45 @@ placeholder de texto
 ---
 
 # Diseño de Interfaces
-Placeholder de texto
+
+## Objetivo
+
+El diseño de interfaces busca representar de manera visual e interactiva la solución propuesta para Vacaciones con Clase, permitiendo validar inicialmente la experiencia de los usuarios antes de la implementación definitiva.
+
+
+- Cliente: consulta de planes, visualización del detalle de un paquete y envío de una solicitud de información mediante un formulario.
+- Asesor: inicio de sesión, consulta de Leads asignados, seguimiento de oportunidades y actualización del estado de las ventas.
+
+## Herramientas utilizadas
+
+El diseño y prototipo interactivo fueron realizados utilizando **Figma y Figma Make**.
+
+## Prototipo
+
+El prototipo permite navegar entre las principales interfaces diseñadas para el cliente y el asesor.
+
+
+
+## Prueba inicial del prototipo
+
+Se realizó una prueba inicial de aceptación del prototipo con dos usuarios.
+
+Los usuarios fueron familiares de uno de los integrantes del proyecto y no tenían conocimiento previo sobre el funcionamiento de la aplicación. Se les solicitó realizar las tareas principales del flujo como si fueran usuarios reales del sistema.
+
+### Casos de prueba
+
+| Caso | Acción del usuario | Resultado esperado | Resultado |
+
+ CP-01:  Entrar al catálogo y buscar un plan | El usuario puede visualizar los planes disponibles |  Aprobado |
+ CP-02:  Seleccionar un plan | Se muestra la información del plan |  Aprobado |
+ CP-03:  Seleccionar la opción para solicitar información | Se abre el formulario de solicitud |  Aprobado |
+ CP-04:  Completar y enviar el formulario | Se muestra una confirmación de solicitud |  Aprobado |
+ CP-05:  Entrar como asesor y consultar un Lead | El asesor puede visualizar la información del Lead y su estado |  Aprobado |
+
+### Resultado de la prueba
+
+Los dos usuarios lograron completar los casos de prueba planteados 
+
+
+**Enlace al prototipo:**  
+https://read-silk-90095017.figma.site/
