@@ -299,3 +299,6 @@ Los dos usuarios lograron completar los casos de prueba planteados
 
 **Enlace al prototipo:**  
 https://read-silk-90095017.figma.site/
+
+###Evidencias de reuniones
+- <img width="1143" height="760" alt="Diagrama de componentes" src="https://github.com/myripyesid/vacaciones-con-clase/issues/2#issuecomment-5347469800" />
