@@ -6,7 +6,7 @@
 Plataforma web para que una agencia de viajes publique su catálogo de planes turísticos, capture solicitudes de clientes (leads) y permita a sus asesores gestionarlas en un CRM interno.</p>
 </blockquote>
 <blockquote>
-<p>📌 <strong>Cómo usar este documento:</strong> todo lo que está entre <code>[CORCHETES EN MAYÚSCULAS]</code> es un <em>placeholder</em> que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio.</p>
+<p>📌 <strong>Cómo usar este documento:</strong> todo lo que está entre <code>[CORCHETES EN MAYÚSCULAS]</code> es un <em>placeholder</em> que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio y de la información entregada por el equipo.</p>
 </blockquote>
 <hr>
 <h2>Tabla de contenido</h2>
@@ -34,10 +34,9 @@ Plataforma web para que una agencia de viajes publique su catálogo de planes tu
 Proyecto | Vacaciones con Clase
 Curso | Proyecto Integrador 2
 Sprint | 3 — Producto final
-Cliente | [NOMBRE DEL CLIENTE / AGENCIA]
-Equipo | [INTEGRANTE 1 — rol], [INTEGRANTE 2 — rol], [INTEGRANTE 3 — rol], [INTEGRANTE 4 — rol]
-Scrum Master / Product Owner | [NOMBRE] / [NOMBRE]
-Fechas del sprint | [FECHA INICIO] → [FECHA FIN]
+Cliente | Vacaciones con Clase
+Fechas del sprint | 1 de noviembre → 11 de noviembre (2026)
+Sprint Goal | Despliegue, pruebas unitarias y de usabilidad
 
 </body></html><!--EndFragment-->
 </body>
@@ -46,7 +45,7 @@ Fechas del sprint | [FECHA INICIO] → [FECHA FIN]
 > **Proyecto Integrador 2 · Entrega Sprint 3**
 > Plataforma web para que una agencia de viajes publique su catálogo de planes turísticos, capture solicitudes de clientes (leads) y permita a sus asesores gestionarlas en un CRM interno.
 
-> 📌 **Cómo usar este documento:** todo lo que está entre `[CORCHETES EN MAYÚSCULAS]` es un *placeholder* que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio.
+> 📌 **Cómo usar este documento:** todo lo que está entre `[CORCHETES EN MAYÚSCULAS]` es un *placeholder* que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio y de la información entregada por el equipo.
 
 ---
 
@@ -76,37 +75,47 @@ Fechas del sprint | [FECHA INICIO] → [FECHA FIN]
 | **Proyecto** | Vacaciones con Clase |
 | **Curso** | Proyecto Integrador 2 |
 | **Sprint** | 3 — Producto final |
-| **Cliente** | `[NOMBRE DEL CLIENTE / AGENCIA]` |
-| **Equipo** | `[INTEGRANTE 1 — rol]`, `[INTEGRANTE 2 — rol]`, `[INTEGRANTE 3 — rol]`, `[INTEGRANTE 4 — rol]` |
-| **Scrum Master / Product Owner** | `[NOMBRE]` / `[NOMBRE]` |
-| **Fechas del sprint** | `[FECHA INICIO]` → `[FECHA FIN]` |
+| **Cliente** | Vacaciones con Clase |
+| **Fechas del sprint** | 1 de noviembre → 11 de noviembre (2026) |
+| **Sprint Goal** | Despliegue, pruebas unitarias y de usabilidad |
+
+### Equipo
+
+| Integrante | Rol |
+|---|---|
+| Marbin Rivera | Scrum Master, Backend |
+| Juan Esteban Peña Rojas | Frontend |
+| Diego Sandoval | Product Owner |
+| Juan José Restrepo | Backend |
+| Camilo Moreno | Frontend |
 
 ### Enlaces clave
 
 | Recurso | Enlace |
 |---|---|
-| 🌐 **Aplicación desplegada (frontend)** | `[URL_FRONTEND_DESPLEGADO]` |
-| 🔌 **API desplegada (backend)** | `[URL_BACKEND_DESPLEGADO]/api/` |
-| 🛠️ **Panel de administración** | `[URL_BACKEND_DESPLEGADO]/admin/` |
+| 🌐 **Aplicación desplegada** | http://3.145.64.78:3000/ |
+| 🔌 **API** | Sin URL independiente: el backend corre contenerizado junto al frontend (ver [[sección 11](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#11-despliegue-de-la-aplicaci%C3%B3n)](#11-despliegue-de-la-aplicación)) |
+| 🛠️ **Panel de administración** | `[URL_PANEL_ADMIN — CONFIRMAR]` |
 | 💻 **Repositorio** | https://github.com/myripyesid/vacaciones-con-clase (rama `despliegue`) |
-| 📋 **Tablero / Backlog** | `[ENLACE AL TABLERO: GitHub Projects / Jira / Trello]` |
+| 📋 **Tablero / Backlog** | [[Vacaciones con clase — Backlog (GitHub Projects)](https://github.com/users/myripyesid/projects/1)](https://github.com/users/myripyesid/projects/1) |
 | 🗂️ **Repositorio de ceremonias y evidencias** | `[ENLACE]` |
-| 🎥 **Video demo / manual de usuario** | `[ENLACE_VIDEO_MANUAL]` |
+| 🎥 **Videos de pruebas de usabilidad** | [[S1](https://drive.google.com/file/d/1pYqs5oi3OnTToBRg5jKnB1sfrIHV2kng/view)](https://drive.google.com/file/d/1pYqs5oi3OnTToBRg5jKnB1sfrIHV2kng/view) · [[S2](https://drive.google.com/file/d/1KiT-euuSD-jMrdBrifLRcqe8kvohr7zJ/view)](https://drive.google.com/file/d/1KiT-euuSD-jMrdBrifLRcqe8kvohr7zJ/view) · [[S3](https://drive.google.com/file/d/1tM-XUTg3TKhUnfTFBgOSyWNi5S6g9SDi/view)](https://drive.google.com/file/d/1tM-XUTg3TKhUnfTFBgOSyWNi5S6g9SDi/view) |
+| 🎥 **Video del manual de usuario** | `[ENLACE_VIDEO_MANUAL]` |
 
 ### Credenciales de demostración (solo para evaluación)
 
 | Rol | Usuario | Contraseña |
 |---|---|---|
-| Asesor de prueba | `[USUARIO_ASESOR_DEMO]` | `[CONTRASEÑA_DEMO]` |
+| Asesor de prueba | `lola.lozano` | `password123` |
 | Administrador | `[USUARIO_ADMIN_DEMO]` | `[CONTRASEÑA_DEMO]` |
 
-> ⚠️ No publiquen contraseñas reales en una wiki pública. Usen cuentas creadas solo para la demo y cámbienlas después de la sustentación.
+> ⚠️ Cuenta creada solo para la evaluación. Si la wiki es pública, cambien o eliminen esta contraseña después de la sustentación (y no usen una contraseña que usen en otros sitios).
 
 ---
 
 ## 2. Resumen del Sprint 3
 
-**Sprint Goal:** `[REDACTAR EL SPRINT GOAL OFICIAL. Sugerencia: «Concluir y pulir el MVP: permitir al asesor consultar sus leads y su detalle, validar el producto con usuarios reales y dejarlo desplegado en una nube pública»]`
+**Sprint Goal:** Despliegue, pruebas unitarias y de usabilidad.
 
 ### Qué se logró
 
@@ -117,8 +126,8 @@ Fechas del sprint | [FECHA INICIO] → [FECHA FIN]
 - ✅ Vista de detalle de un lead (cliente, plan de interés y datos de la solicitud).
 - ✅ Aplicación dockerizada (PostgreSQL + Django + React/Nginx) con un solo comando.
 - ✅ 13 pruebas automáticas del backend, todas en verde.
-- 🔲 Pruebas de usabilidad con usuarios finales: `[COMPLETAR TRAS EJECUTARLAS]`
-- 🔲 Despliegue en nube pública: `[COMPLETAR CON LA URL FINAL]`
+- ✅ Despliegue en nube pública (AWS EC2): http://3.145.64.78:3000/
+- ✅ Pruebas de usabilidad: 3 sesiones grabadas con 2 personas, con 17 problemas de interfaz identificados y priorizados (ver [[sección 9](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#9-resultados-de-las-pruebas-de-usabilidad)](#9-resultados-de-las-pruebas-de-usabilidad)).
 
 ### Qué quedó pendiente (deuda hacia el cliente)
 
@@ -190,7 +199,7 @@ vacaciones-con-clase/
 
 ### 3.4 Endpoints de la API
 
-Base: `[URL_BACKEND]/api/`
+Base: `/api/` (el backend corre contenerizado junto al frontend; no tiene URL pública independiente)
 
 | Método | Ruta | Acceso | Descripción |
 |---|---|---|---|
@@ -307,6 +316,8 @@ docker compose exec backend python manage.py seed_db --total 30
 | Sprint 3 cerrado | `[SÍ/NO]` | `[ENLACE]` |
 | Historias no terminadas movidas al backlog / Sprint 4 | `[SÍ/NO]` | `[ENLACE]` |
 
+Tablero: [[Vacaciones con clase — Backlog](https://github.com/users/myripyesid/projects/1)](https://github.com/users/myripyesid/projects/1)
+
 > 🖼️ `![Tablero del Sprint 3 al cierre](URL_CAPTURA_TABLERO)`
 > 🖼️ `![Burndown / velocidad del sprint](URL_CAPTURA_BURNDOWN)`
 
@@ -349,104 +360,136 @@ docker compose exec backend python manage.py seed_db --total 30
 
 ## 6. Caso de Negocio — versión final
 
-> ℹ️ El documento maestro pide seguir el «Esquema del Caso de Negocio» de la entrega anterior. Mantengan aquí **la numeración de ese esquema**; lo que sigue conserva sus secciones previas como resumen y desarrolla en detalle la **Sección 6 (Viabilidad)**, que es la que cierra el Sprint 3.
+> Versión final del Caso de Negocio. Las secciones previas se conservan como resumen (pegar aquí el texto completo de la versión del Sprint 2 si se requiere); se incorpora la **actualización del Sprint 3** (propuesta de valor, beneficiarios, finanzas) y se cierra la **Sección 6 — Viabilidad del proyecto**.
 
-### 6.0 Secciones previas (actualizar con la versión del Sprint 2)
+### 6.0 Actualización del Sprint 3
 
-| Sección | Contenido |
+#### Propuesta de valor
+
+La aplicación permitirá centralizar la información de los clientes potenciales interesados en los planes turísticos y facilitar su gestión por parte de los asesores comerciales. Esto busca reducir la dispersión de información y facilitar el seguimiento de las solicitudes desde su registro hasta su asignación y consulta.
+
+#### Beneficiarios
+
+| Beneficiario | Beneficio |
 |---|---|
-| 1. Resumen ejecutivo | `[PEGAR VERSIÓN ACTUALIZADA]` |
-| 2. Descripción del problema / oportunidad | La agencia gestiona las solicitudes de clientes de forma `[DESCRIBIR PROCESO ACTUAL: WhatsApp, Excel, llamadas…]`, lo que dificulta priorizar, asignar y dar seguimiento. |
-| 3. Objetivos del proyecto | Centralizar el catálogo, capturar solicitudes en línea, asignarlas a un asesor y dar visibilidad del embudo de ventas. |
-| 4. Alcance | Sitio público + CRM de asesores (ver [[sección 3.5](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#35-funcionalidades-entregadas)](#35-funcionalidades-entregadas)). Fuera de alcance: pagos en línea, `[OTROS]`. |
-| 5. Alternativas / análisis de la situación | `[PEGAR VERSIÓN ACTUALIZADA]` |
+| **Agencia de viajes** | Centralización de solicitudes y mejor organización de los clientes potenciales. |
+| **Asesores comerciales** | Acceso a los leads asignados y a su información de contacto. |
+| **Clientes potenciales** | Posibilidad de enviar solicitudes de información sobre los planes turísticos. |
 
-### 6. Viabilidad del proyecto
+### Sección 4 — Finanzas
+
+Los valores monetarios se expresan en pesos colombianos (COP). Debido a que no se dispone de información financiera confirmada, los valores pendientes se mantienen como *por definir*.
+
+#### Presupuesto de preoperación
+
+Este presupuesto contempla los recursos necesarios para desarrollar y preparar el MVP para su utilización.
+
+| Rubro | Unidad | Cantidad | Costo unitario (COP) | Subtotal (COP) |
+|---|---|---|---|---|
+| Personal de desarrollo | Proyecto | Por definir | Por definir | Por definir |
+| Equipos de cómputo | Unidad | Por definir | Por definir | Por definir |
+| Licencias de software | Licencia | Por definir | Por definir | Por definir |
+| Activos digitales | Servicio | Por definir | Por definir | Por definir |
+| Dominio de la aplicación | Año | Por definir | Por definir | Por definir |
+| Alojamiento de la aplicación | Servicio | Por definir | Por definir | Por definir |
+| Transporte | Gasto | Por definir | Por definir | Por definir |
+| Registro de propiedad int. | Trámite | Por definir | Por definir | Por definir |
+| Publicidad | Campaña | Por definir | Por definir | Por definir |
+| **Total** | | | | **Por definir** |
+
+**Consideraciones:**
+
+- El desarrollo está a cargo de estudiantes. La existencia de costos salariales no está confirmada.
+- El sitio web de la agencia ya existe, pero la aplicación del MVP será independiente.
+- No se ha definido el proveedor de alojamiento ni la necesidad de adquirir un dominio adicional.
+- Los rubros no aplicables deberán justificarse y ajustarse cuando se conozca el plan de operación.
+
+> 📝 *Nota de actualización:* para las pruebas del Sprint 3 el MVP se alojó en una instancia de **AWS EC2** (ver [[sección 11](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#11-despliegue-de-la-aplicaci%C3%B3n)](#11-despliegue-de-la-aplicación)). El costo de ese servicio **aún no se ha incorporado** a la tabla, porque el proveedor definitivo para la operación no está acordado con el cliente.
+
+#### Costos operacionales fijos
+
+Gastos que podrían mantenerse periódicamente, independientemente de la cantidad de clientes gestionados.
+
+| Rubro | Periodicidad | Valor mensual (COP) |
+|---|---|---|
+| Alojamiento de la aplicación | Mensual | Por definir |
+| Dominio propio, si aplica | Anual | Por definir |
+| Mantenimiento técnico | Según acuerdo | Por definir |
+| Licencias o servicios digitales | Según proveedor | Por definir |
+
+#### Costos variables
+
+Gastos que pueden cambiar según el uso de la aplicación.
+
+| Rubro | Unidad de cálculo | Valor (COP) |
+|---|---|---|
+| Almacenamiento adicional | Por consumo | Por definir |
+| Servicios externos de pago | Por uso | Por definir |
+| Procesamiento de solicitudes | Por cliente | Por definir |
+
+No se ha confirmado que la aplicación utilice servicios externos de pago ni que exista un costo marginal por cada cliente registrado. Estos rubros deberán validarse antes de establecer el presupuesto final.
+
+---
+
+### Sección 6 — Viabilidad del proyecto
 
 #### 6.1 Análisis de viabilidad técnica
 
 | Criterio | Evaluación | Sustento |
 |---|---|---|
 | Madurez de la tecnología | ✅ Alta | Django, React y PostgreSQL son tecnologías estables, con amplia documentación y comunidad. |
-| Capacidad del equipo | `[✅/⚠️]` | `[EXPERIENCIA DEL EQUIPO CON LA PILA]` |
+| Capacidad del equipo | ✅ Adecuada | El equipo cuenta con perfiles de backend y frontend que construyeron y desplegaron el MVP. |
 | Arquitectura | ✅ Adecuada | API REST desacoplada del frontend; el modelo de datos cubre el flujo cliente → lead → venta. |
-| Portabilidad | ✅ Alta | Todo corre con Docker Compose; el mismo contenedor sirve en local y en nube. |
-| Seguridad | ⚠️ Aceptable para MVP | Autenticación por token y aislamiento de datos por asesor (un asesor no puede ver leads de otro, verificado con pruebas automáticas). Pendiente endurecer la configuración de producción (ver [[sección 13](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#13-deuda-t%C3%A9cnica-y-plan-para-un-hipot%C3%A9tico-sprint-4)](#13-deuda-técnica-y-plan-para-un-hipotético-sprint-4)). |
-| Rendimiento y escalabilidad | ✅ Suficiente | El volumen esperado de una agencia pequeña/mediana es bajo; consultas con `select_related` y backend sin estado, escalable horizontalmente. |
-| Mantenibilidad | ✅ Buena | Código separado por capas y componentes; pruebas automáticas en el backend. |
+| Portabilidad | ✅ Alta | Todo corre con Docker Compose; el mismo conjunto de contenedores funcionó en local y en una instancia EC2 de AWS. |
+| Despliegue | ✅ Demostrado | El MVP está accesible desde internet en `http://3.145.64.78:3000/`. |
+| Seguridad | ⚠️ Aceptable para MVP | Autenticación por token y aislamiento de datos por asesor (un asesor no puede ver leads de otro, verificado con pruebas automáticas). Para operar con datos reales se requiere HTTPS, un dominio propio y endurecer la configuración (ver [[sección 13](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#13-deuda-t%C3%A9cnica-y-plan-para-un-hipot%C3%A9tico-sprint-4)](#13-deuda-técnica-y-plan-para-un-hipotético-sprint-4)). |
+| Rendimiento y escalabilidad | ✅ Suficiente | El volumen esperado de una agencia es bajo; el backend no guarda estado y puede escalarse horizontalmente. |
+| Mantenibilidad | ✅ Buena | Código separado por capas y componentes; 13 pruebas automáticas en el backend. |
 
-**Conclusión técnica:** el proyecto **es técnicamente viable**, y el MVP lo demuestra: está implementado, probado y ejecutable en contenedores.
+**Conclusión técnica:** el proyecto **es técnicamente viable**; el MVP está implementado, probado y desplegado.
 
 #### 6.2 Análisis de viabilidad operativa
 
 | Criterio | Evaluación | Sustento |
 |---|---|---|
-| Aceptación por los usuarios | `[✅/⚠️]` | `[RESULTADOS DE USABILIDAD — ver sección 9]` |
-| Encaje con el proceso del cliente | `[✅/⚠️]` | El flujo cliente → solicitud → asesor → seguimiento replica el proceso comercial de la agencia. |
-| Capacitación necesaria | `[BAJA/MEDIA]` | Existe un manual de usuario ([[sección 10](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#10-manual-de-usuario)](#10-manual-de-usuario)). `[HORAS ESTIMADAS DE CAPACITACIÓN]` |
-| Soporte y operación | `[DEFINIR]` | `[QUIÉN ADMINISTRA USUARIOS, RESPALDOS Y CONTENIDO DEL CATÁLOGO]` |
+| Aceptación por los usuarios | ⚠️ Positiva con reservas | Un asesor comercial real de la agencia probó la aplicación como cliente y como asesor, y una persona externa dio comentarios generales (ver [[sección 9](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#9-resultados-de-las-pruebas-de-usabilidad)](#9-resultados-de-las-pruebas-de-usabilidad)). Se identificaron mejoras de interfaz que no impiden el uso del flujo principal. |
+| Encaje con el proceso del cliente | ✅ Adecuado | El flujo cliente → solicitud → asesor → consulta replica el proceso comercial descrito en la propuesta de valor. |
+| Funcionalidad que falta para la operación completa | ⚠️ Parcial | Aún no se puede cambiar el estado de un lead ni registrar la venta desde la interfaz (ver sección 13); hoy la aplicación sirve para **captar y consultar** leads, no para gestionar todo el ciclo de venta. |
+| Capacitación necesaria | ✅ Baja | La interfaz es sencilla y existe un [[manual de usuario](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#10-manual-de-usuario)](#10-manual-de-usuario). |
+| Soporte y operación | ⚠️ Por definir | Falta acordar con la agencia quién administra usuarios, respaldos y el catálogo. |
 
 #### 6.3 Análisis económico (costo-beneficio)
 
-> Completar con las cifras reales del equipo. No se incluyen valores inventados.
+Con la información disponible **no es posible calcular costo-beneficio de forma confiable**: los rubros de la Sección 4 están *por definir* porque (a) el desarrollo lo realizan estudiantes y no hay costos salariales confirmados, (b) no se ha definido el proveedor de alojamiento ni la necesidad de un dominio adicional, y (c) no se han validado costos marginales por cliente.
 
-**Costos de desarrollo (únicos)**
+Lo que sí se puede afirmar:
 
-| Concepto | Cálculo | Valor (COP) |
-|---|---|---|
-| Horas de desarrollo | `[N° HORAS] × [VALOR HORA]` | `[$]` |
-| Diseño / UX | `[...]` | `[$]` |
-| Pruebas y puesta en producción | `[...]` | `[$]` |
-| **Total inversión** | | **`[$]`** |
+- **Los costos de operación identificables son pocos y de naturaleza baja:** alojamiento de una instancia (la usada para pruebas fue AWS EC2), dominio y certificado si se desea un sitio propio, y mantenimiento técnico.
+- **No hay costos variables confirmados** por uso, ya que la aplicación no emplea servicios externos de pago.
+- **Los beneficios son principalmente operativos** (centralización de información, menor dispersión, seguimiento de solicitudes). Su valor en pesos requiere que la agencia aporte datos de su situación actual (leads por mes, tiempo de respuesta, tasa de conversión).
 
-**Costos de operación (recurrentes, mensuales)**
-
-| Concepto | Valor mensual (COP) |
-|---|---|
-| Hosting / servidor | `[$]` |
-| Base de datos administrada | `[$]` |
-| Dominio y certificado SSL | `[$]` |
-| Mantenimiento y soporte | `[$]` |
-| **Total mensual** | **`[$]`** |
-
-**Beneficios esperados**
-
-| Beneficio | Indicador | Estimación |
-|---|---|---|
-| Menor tiempo de respuesta a solicitudes | Horas hasta el primer contacto | `[ANTES → DESPUÉS]` |
-| Más solicitudes capturadas | Leads/mes | `[ANTES → DESPUÉS]` |
-| Mayor conversión por seguimiento ordenado | % de leads que llegan a `GANADO` | `[ANTES → DESPUÉS]` |
-| Ahorro de tiempo administrativo | Horas/semana | `[...]` |
-
-**Indicadores financieros** (opcional, según el esquema del curso)
-
-| Indicador | Resultado |
-|---|---|
-| Beneficio neto mensual | `[BENEFICIOS − COSTOS OPERATIVOS]` |
-| Periodo de recuperación (payback) | `[INVERSIÓN ÷ BENEFICIO NETO MENSUAL] meses` |
-| ROI a 12 meses | `[(BENEFICIO ANUAL − COSTO ANUAL) ÷ INVERSIÓN]` |
+Para completar este análisis antes de la decisión de operación se necesita: `[COTIZAR ALOJAMIENTO Y DOMINIO]`, `[ACORDAR MANTENIMIENTO]` y `[OBTENER DATOS ACTUALES DE LA AGENCIA]`.
 
 #### 6.4 Riesgos y mitigación
 
 | Riesgo | Probabilidad | Impacto | Mitigación |
 |---|---|---|---|
-| Baja adopción por parte de los asesores | `[M]` | Alto | Capacitación con el manual; ajustes de interfaz según pruebas de usabilidad. |
-| Caída o pérdida de datos | `[B]` | Alto | Respaldos periódicos de PostgreSQL; volumen persistente. |
-| Exposición de credenciales o datos de clientes | `[M]` | Alto | Variables de entorno, `DEBUG=False`, HTTPS, contraseñas robustas. |
-| Costos de hosting por encima de lo previsto | `[B]` | Medio | Plan de nube escalable bajo demanda. |
-| `[OTRO]` | `[...]` | `[...]` | `[...]` |
+| Baja adopción por parte de los asesores | Media | Alto | Capacitación con el manual; aplicar los ajustes de usabilidad priorizados. |
+| El MVP no cubre todo el ciclo de venta | Alta | Medio | Implementar en el Sprint 4 el cambio de estado y el registro de ventas. |
+| Pérdida de datos | Baja | Alto | Respaldos periódicos de PostgreSQL y volumen persistente. |
+| Exposición de credenciales o datos de clientes | Media | Alto | Variables de entorno, HTTPS, contraseñas robustas, rotar claves. |
+| Cambio de IP al reiniciar la instancia | Media | Medio | Asociar una IP elástica o un dominio. |
+| Costos de operación no definidos | Media | Medio | Cerrar los rubros de la Sección 4 con la agencia antes de operar. |
 
 ### 6.5 Conclusión del Caso de Negocio
 
-> Redactar una conclusión coherente con los análisis anteriores. Plantilla:
+Con base en el análisis, **el proyecto Vacaciones con Clase es viable técnica y operativamente, y su viabilidad económica queda condicionada a definir los costos de operación**:
 
-Con base en el análisis de viabilidad, **el proyecto Vacaciones con Clase es `[VIABLE / VIABLE CON CONDICIONES]`**:
+- **Técnicamente**, la solución usa tecnologías maduras, está contenerizada, supera las pruebas automáticas y ya funciona desplegada en AWS.
+- **Operativamente**, responde a la necesidad de centralizar solicitudes y facilitar el trabajo de los asesores; las pruebas de usabilidad mostraron que el flujo principal se puede usar y dejaron una lista de mejoras de interfaz.
+- **Económicamente**, los costos son bajos y principalmente de alojamiento y mantenimiento, pero no pueden cuantificarse hasta que la agencia confirme el proveedor, el dominio y el acuerdo de mantenimiento.
 
-- **Técnicamente**, la solución está construida con tecnologías maduras, corre en contenedores y supera las pruebas automáticas.
-- **Operativamente**, `[RESUMEN DE USABILIDAD Y ENCAJE CON EL PROCESO DEL CLIENTE]`.
-- **Económicamente**, la inversión de `[$ TOTAL]` se recupera en aproximadamente `[N] meses` con un beneficio neto mensual de `[$]`.
-
-Se recomienda `[PRÓXIMOS PASOS: operar el MVP, ejecutar el Sprint 4 con las mejoras de la sección 13, etc.]`.
+**Recomendación:** operar el MVP en la modalidad de captación y consulta de leads, ejecutar un Sprint 4 centrado en completar el ciclo de venta (cambio de estado y registro de ventas) y en las mejoras de usabilidad, y cerrar con el cliente la Sección 4 de finanzas.
 
 ---
 
@@ -548,283 +591,430 @@ OK
 
 ## 9. Resultados de las pruebas de usabilidad
 
-> Ejecutadas con usuarios finales siguiendo el **«Protocolo de Pruebas de Usabilidad»** del Sprint 2. Si el protocolo del equipo difiere de lo que aparece aquí, **prevalece el protocolo del Sprint 2**; ajusten las tablas para que coincidan *tal como fueron planteadas*.
+> Ejecutadas con usuarios finales siguiendo el **«Protocolo de Pruebas de Usabilidad»** del Sprint 2. Enlace al protocolo: `[ENLACE_PROTOCOLO_SPRINT_2]`.
+> Las tareas de la sección 9.4 se definieron a partir de las funciones reales de la aplicación; si el protocolo del Sprint 2 usa otras, **prevalece el protocolo** y deben ajustarse.
 
 ### 9.1 Objetivo
 
-Evaluar qué tan fácil, rápido y satisfactorio es para los usuarios finales: (a) cotizar un plan en el sitio público y (b) gestionar leads desde el portal de asesores; e identificar mejoras de interfaz.
+Evaluar qué tan fácil, rápido y satisfactorio es para los usuarios: (a) explorar los planes y enviar una solicitud desde el sitio público y (b) consultar y revisar leads desde el portal de asesores; e identificar mejoras de interfaz.
 
-### 9.2 Participantes
+### 9.2 Participantes y sesiones
 
-Deben representar al público objetivo definido en el protocolo: **clientes potenciales** (viajeros) y **asesores** de la agencia.
+Se realizaron **3 sesiones grabadas con 2 personas**:
 
-| ID | Perfil | Edad | Experiencia con apps similares | Dispositivo | Fecha | Modalidad |
-|---|---|---|---|---|---|---|
-| P1 | Cliente | `[...]` | `[ALTA/MEDIA/BAJA]` | `[PC/Celular]` | `[FECHA]` | `[Presencial/Remota]` |
-| P2 | Cliente | `[...]` | `[...]` | `[...]` | `[FECHA]` | `[...]` |
-| P3 | Cliente | `[...]` | `[...]` | `[...]` | `[FECHA]` | `[...]` |
-| P4 | Asesor | `[...]` | `[...]` | `[...]` | `[FECHA]` | `[...]` |
-| P5 | Asesor | `[...]` | `[...]` | `[...]` | `[FECHA]` | `[...]` |
+| Sesión | Participante | Perfil | Rol en la prueba | Dispositivo | Alcance de la sesión |
+|---|---|---|---|---|---|
+| S1 | Persona externa al equipo (familiar de un integrante) | Usuario general, `[EDAD]` | Visitante del sitio | Computador | Comentarios generales sobre la página |
+| S2 | Leonardo | Asesor comercial, `[EDAD / AÑOS DE EXPERIENCIA]` | **Cliente** | Celular | Uso del sitio público como cliente |
+| S3 | Leonardo | Asesor comercial | **Asesor** | Computador | Uso del portal de asesores |
 
-`[JUSTIFICAR EN 2-3 LÍNEAS POR QUÉ ESTOS PARTICIPANTES REPRESENTAN AL PÚBLICO OBJETIVO]`
+**Representatividad:** Leonardo es asesor comercial y por tanto representa directamente al usuario del portal de asesores. Para el rol de cliente, S1 y S2 aportan la mirada de personas que no conocen el desarrollo.
+
+**Limitaciones (declaradas):** la muestra es pequeña (2 personas) y una de ellas participó en dos roles, por lo que los resultados son **indicativos y no estadísticamente representativos**. Para un Sprint 4 se recomienda ampliar a `[N]` clientes potenciales adicionales.
 
 ### 9.3 Entorno y herramientas
 
 | Elemento | Detalle |
 |---|---|
-| Versión probada | `[URL DESPLEGADA / COMMIT]` |
-| Herramienta de grabación | `[Meet / Zoom / OBS]` |
-| Consentimiento informado | `[SÍ — ENLACE AL FORMATO FIRMADO]` |
+| Versión probada | Aplicación desplegada: `http://3.145.64.78:3000/` · commit `[HASH]` |
+| Herramienta de grabación | `[PANTALLA DEL CELULAR / OBS / MEET]` |
+| Consentimiento informado | `[SÍ — ENLACE O MENCIÓN]` |
 | Facilitador / observador | `[NOMBRES]` |
+| Fechas de las sesiones | `[FECHAS]` |
 
 ### 9.4 Tareas aplicadas
 
-> Tareas sugeridas a partir de las funciones reales de la app. Reemplácenlas por las del protocolo del Sprint 2 si son distintas.
+| Tarea | Sesión | Descripción (lo que se le pide al usuario) | Criterio de éxito | Tiempo objetivo |
+|---|---|---|---|---|
+| T1 | S2 | «Encuentra un plan al destino que más te guste.» | Abre el detalle de un plan. | `[30 s]` |
+| T2 | S2 | «Averigua qué incluye ese plan.» | Identifica la lista de inclusiones. | `[20 s]` |
+| T3 | S2 | «Pide que te contacten para ese plan.» | Envía el formulario y ve la confirmación. | `[90 s]` |
+| T4 | S3 | «Inicia sesión en el portal.» | Llega al dashboard. | `[30 s]` |
+| T5 | S3 | «¿Cuántos leads nuevos tienes?» | Responde con la cifra correcta. | `[15 s]` |
+| T6 | S3 | «Encuentra a un cliente específico y mira qué plan pidió.» | Abre el detalle del lead correcto. | `[45 s]` |
+| T7 | S3 | «Revisa el presupuesto y las observaciones de ese lead.» | Ubica ambos datos. | `[20 s]` |
+| — | S1 | Exploración libre con comentarios en voz alta. | No aplica. | — |
 
-| Tarea | Perfil | Descripción (lo que se le pide al usuario) | Criterio de éxito |
-|---|---|---|---|
-| T1 | Cliente | «Encuentra un plan a Cartagena.» | Abre el detalle de un plan de Cartagena. |
-| T2 | Cliente | «Averigua qué incluye ese plan.» | Identifica la lista de inclusiones. |
-| T3 | Cliente | «Solicita una cotización para 2 personas en diciembre.» | Envía el formulario y ve la confirmación. |
-| T4 | Asesor | «Inicia sesión en el portal.» | Llega al dashboard. |
-| T5 | Asesor | «¿Cuántos leads nuevos tienes?» | Responde con la cifra correcta. |
-| T6 | Asesor | «Encuentra a la clienta `[NOMBRE]` y revisa qué plan pidió.» | Abre el detalle del lead correcto. |
-| T7 | Asesor | «Revisa el presupuesto y las observaciones de ese lead.» | Ubica ambos datos. |
+> Los **tiempos objetivo** son metas propuestas por el equipo; ajústenlas si el protocolo del Sprint 2 define otras.
 
 ### 9.5 Videos de las sesiones
 
-> 🎥 Cada sesión se graba (pantalla + voz, y cara si hay consentimiento). Reemplacen cada placeholder con el enlace al video (YouTube no listado, Drive, Teams, etc.).
-
-| Participante | Perfil | Video | Duración |
+| Sesión | Participante / rol | Video | Duración |
 |---|---|---|---|
-| P1 | Cliente | 🎥 **`[VIDEO_PRUEBA_USABILIDAD_P1]`** → `[URL_VIDEO_P1]` | `[mm:ss]` |
-| P2 | Cliente | 🎥 **`[VIDEO_PRUEBA_USABILIDAD_P2]`** → `[URL_VIDEO_P2]` | `[mm:ss]` |
-| P3 | Cliente | 🎥 **`[VIDEO_PRUEBA_USABILIDAD_P3]`** → `[URL_VIDEO_P3]` | `[mm:ss]` |
-| P4 | Asesor | 🎥 **`[VIDEO_PRUEBA_USABILIDAD_P4]`** → `[URL_VIDEO_P4]` | `[mm:ss]` |
-| P5 | Asesor | 🎥 **`[VIDEO_PRUEBA_USABILIDAD_P5]`** → `[URL_VIDEO_P5]` | `[mm:ss]` |
-| **Resumen** | Todos | 🎥 **`[VIDEO_RESUMEN_USABILIDAD]`** → `[URL_VIDEO_RESUMEN]` | `[mm:ss]` |
+| S1 | Persona externa · PC · comentarios generales | 🎥 [**[Feedback_VCC.mp4](https://drive.google.com/file/d/1pYqs5oi3OnTToBRg5jKnB1sfrIHV2kng/view)**](https://drive.google.com/file/d/1pYqs5oi3OnTToBRg5jKnB1sfrIHV2kng/view) | `[mm:ss]` |
+| S2 | Leonardo como **cliente** · celular | 🎥 [**[142522.mp4](https://drive.google.com/file/d/1KiT-euuSD-jMrdBrifLRcqe8kvohr7zJ/view)**](https://drive.google.com/file/d/1KiT-euuSD-jMrdBrifLRcqe8kvohr7zJ/view) | `[mm:ss]` |
+| S3 | Leonardo como **asesor** · PC | 🎥 [**[142534.mp4](https://drive.google.com/file/d/1tM-XUTg3TKhUnfTFBgOSyWNi5S6g9SDi/view)**](https://drive.google.com/file/d/1tM-XUTg3TKhUnfTFBgOSyWNi5S6g9SDi/view) | `[mm:ss]` |
+| Resumen | Edición con los momentos clave | 🎥 **`[VIDEO_RESUMEN_USABILIDAD]`** → `[URL_VIDEO_RESUMEN]` | `[mm:ss]` |
 
-Formato recomendado para insertarlos en la wiki de GitHub:
-
-```markdown
-[![Prueba de usabilidad P1](URL_MINIATURA_P1)](URL_VIDEO_P1)
-```
+> ⚠️ Verifiquen que los tres enlaces de Drive tengan acceso para «Cualquier persona con el enlace» (o para el correo del profesor), o no podrán abrirse.
 
 ### 9.6 Datos recopilados
 
-**Tiempo por tarea (segundos)**
+> Los datos de esta sección deben tomarse **de lo observado en los videos** (cronómetro en mano). Llenen cada `[ ]`.
 
-| Tarea | P1 | P2 | P3 | P4 | P5 | Promedio | Tiempo esperado |
-|---|---|---|---|---|---|---|---|
-| T1 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]` | `[ ]` |
-| T2 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]` | `[ ]` |
-| T3 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]` | `[ ]` |
-| T4 | — | — | — | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| T5 | — | — | — | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| T6 | — | — | — | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| T7 | — | — | — | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
+**Tiempo por tarea (mm:ss)**
 
-**Éxito y errores** (✅ completó solo · ⚠️ con ayuda · ❌ no completó; entre paréntesis, n.º de errores)
+| Tarea | Sesión | Tiempo obtenido | Tiempo objetivo | ¿Cumplió? |
+|---|---|---|---|---|
+| T1 | S2 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T2 | S2 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T3 | S2 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T4 | S3 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T5 | S3 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T6 | S3 | `[ ]` | `[ ]` | `[Sí/No]` |
+| T7 | S3 | `[ ]` | `[ ]` | `[Sí/No]` |
 
-| Tarea | P1 | P2 | P3 | P4 | P5 | Tasa de éxito |
-|---|---|---|---|---|---|---|
-| T1 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]%` |
-| T2 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]%` |
-| T3 | `[ ]` | `[ ]` | `[ ]` | — | — | `[ ]%` |
-| T4 | — | — | — | `[ ]` | `[ ]` | `[ ]%` |
-| T5 | — | — | — | `[ ]` | `[ ]` | `[ ]%` |
-| T6 | — | — | — | `[ ]` | `[ ]` | `[ ]%` |
-| T7 | — | — | — | `[ ]` | `[ ]` | `[ ]%` |
+**Éxito y errores** (✅ completó solo · ⚠️ con ayuda o dudas · ❌ no completó)
 
-**Satisfacción — cuestionario posterior** (escala 1 a 5)
+| Tarea | Sesión | Resultado | N.º de errores o desvíos | Qué ocurrió | Minuto del video |
+|---|---|---|---|---|---|
+| T1 | S2 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T2 | S2 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T3 | S2 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T4 | S3 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T5 | S3 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T6 | S3 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
+| T7 | S3 | `[ ]` | `[ ]` | `[ ]` | `[mm:ss]` |
 
-| Pregunta | P1 | P2 | P3 | P4 | P5 | Promedio |
-|---|---|---|---|---|---|---|
-| Fue fácil completar las tareas | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| La información era clara y fácil de encontrar | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| El diseño me resultó agradable | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| Usaría esta aplicación | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
-| **SUS (opcional, 0–100)** | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` | `[ ]` |
+**Satisfacción (escala 1 a 5)**
 
-**Entrevista posterior** (preguntas según el protocolo)
-
-| Pregunta | Respuestas destacadas |
-|---|---|
-| ¿Qué fue lo que más le gustó? | `[...]` |
-| ¿Qué fue lo más confuso o difícil? | `[...]` |
-| ¿Qué cambiaría o agregaría? | `[...]` |
-
-**Observaciones del facilitador**
-
-| Participante | Tarea | Observación (comportamiento, comentarios, dudas) |
-|---|---|---|
-| `[P#]` | `[T#]` | `[...]` |
-
-### 9.7 Análisis de resultados
-
-`[REDACTAR: qué tareas fueron más fáciles/difíciles, dónde se cometieron más errores, cómo se comparan los tiempos con lo esperado, patrones entre perfiles (cliente vs. asesor, PC vs. celular) y qué dicen las métricas de satisfacción.]`
-
-**Hallazgos**
-
-| # | Hallazgo | Severidad (Alta/Media/Baja) | Evidencia |
+| Pregunta | S1 | S2 | S3 |
 |---|---|---|---|
-| H1 | `[...]` | `[...]` | `[Video P# · mm:ss]` |
-| H2 | `[...]` | `[...]` | `[Video P# · mm:ss]` |
-| H3 | `[...]` | `[...]` | `[Video P# · mm:ss]` |
+| Fue fácil completar las tareas | `[ ]` | `[ ]` | `[ ]` |
+| La información era clara | `[ ]` | `[ ]` | `[ ]` |
+| El diseño me resultó agradable | `[ ]` | `[ ]` | `[ ]` |
+| Usaría esta aplicación | `[ ]` | `[ ]` | `[ ]` |
 
-### 9.8 Conclusiones y decisiones de ajuste
+**Entrevista posterior (según el protocolo)**
+
+| Pregunta | S1 | S2 | S3 |
+|---|---|---|---|
+| ¿Qué fue lo que más le gustó? | `[ ]` | `[ ]` | `[ ]` |
+| ¿Qué fue lo más confuso o difícil? | `[ ]` | `[ ]` | `[ ]` |
+| ¿Qué cambiaría o agregaría? | `[ ]` | `[ ]` | `[ ]` |
+
+### 9.7 Problemas de usabilidad identificados
+
+Estos hallazgos provienen de la **revisión de la interfaz** (botones, vistas y textos) y deben **confirmarse con los videos**: en la columna «Visto en video» anoten la sesión y el minuto en que el participante lo encontró, lo mencionó o se confundió; si no apareció en ninguna sesión, indíquenlo.
+
+#### Sitio público (cliente)
+
+| # | Hallazgo | Impacto para el usuario | Severidad | Visto en video |
+|---|---|---|---|---|
+| H1 | El botón **«Ver planes»** de la portada no lleva al catálogo. | El usuario cree que no funciona y debe usar el menú superior. | Alta | `[S# · mm:ss]` |
+| H2 | El botón **«Conocer destinos»** de la portada no lleva a ninguna sección. | Botón sin efecto visible. | Media | `[S# · mm:ss]` |
+| H3 | El cuadro de búsqueda dice «Buscar destino o plan…», pero solo encuentra por **nombre del plan**, no por destino. | Búsquedas por ciudad pueden dar «sin resultados» aunque existan planes. | Media | `[S# · mm:ss]` |
+| H4 | El catálogo **no permite filtrar** por destino ni por precio. | Difícil comparar planes cuando hay muchos. | Media | `[S# · mm:ss]` |
+| H5 | En el detalle, datos como **duración, tiquetes, alojamiento, «vuelos directos» y «hoteles 4-5★»** aparecen iguales en todos los planes. | Puede generar desconfianza o expectativas erróneas. | Alta | `[S# · mm:ss]` |
+| H6 | Las cifras de la portada («+500 viajeros felices», etc.) son fijas. | Posible pérdida de credibilidad si no son reales. | Baja | `[S# · mm:ss]` |
+| H7 | En el formulario, un error muestra solo «Error al enviar la solicitud», **sin indicar qué campo corregir**. | El usuario no sabe cómo solucionarlo. | Media | `[S# · mm:ss]` |
+| H8 | Tras enviar la solicitud, la confirmación desaparece en unos 2 segundos y la pantalla vuelve sola. | El usuario puede no alcanzar a leerla ni quedar seguro de que se envió. | Media | `[S# · mm:ss]` |
+| H9 | El formulario no muestra **qué asesor** lo atenderá ni un **número de referencia**. | Menos certeza sobre el seguimiento. | Baja | `[S# · mm:ss]` |
+| H10 | Los enlaces del **pie de página** (redes sociales y destinos) no llevan a ninguna parte. | Enlaces que parecen rotos. | Baja | `[S# · mm:ss]` |
+
+#### Portal de asesores
+
+| # | Hallazgo | Impacto para el usuario | Severidad | Visto en video |
+|---|---|---|---|---|
+| H11 | El ítem **«Mis ventas»** del menú lateral no abre ninguna pantalla. | El asesor espera ver sus ventas y no ocurre nada. | Alta | `[S# · mm:ss]` |
+| H12 | En el detalle de un lead **no se puede cambiar el estado** ni registrar que ya se contactó al cliente. | El asesor debe llevar ese seguimiento fuera de la aplicación. | Alta | `[S# · mm:ss]` |
+| H13 | El enlace **«Ver todos →»** de «Actividad reciente» no cambia de pantalla. | Enlace que parece no funcionar. | Media | `[S# · mm:ss]` |
+| H14 | La pantalla de acceso promete **«WhatsApp integrado»**, pero esa función no existe. | Expectativa que la app no cumple. | Media | `[S# · mm:ss]` |
+| H15 | El campo de acceso dice «Correo electrónico / Usuario», pero solo funciona con el **nombre de usuario**. | Posible error al iniciar sesión con el correo. | Media | `[S# · mm:ss]` |
+| H16 | El **número de viajeros** que indica el cliente no aparece en el detalle del lead. | El asesor pierde un dato útil para cotizar. | Media | `[S# · mm:ss]` |
+| H17 | La métrica **«Ingresos totales»** suma el presupuesto del cliente, no el valor real de la venta. | Cifra que puede malinterpretarse. | Media | `[S# · mm:ss]` |
+
+### 9.8 Análisis de resultados
+
+`[REDACTAR TRAS LLENAR LA SECCIÓN 9.6. Orientación: qué tareas fueron más fáciles y cuáles más difíciles; en cuáles hubo más errores o desvíos; cómo se comparan los tiempos con los objetivos; qué diferencias hubo entre el uso en celular (S2) y en computador (S1, S3); qué comentaron los participantes; y cuáles de los hallazgos H1–H17 se confirmaron en los videos.]`
+
+**Conclusiones preliminares (a validar con los datos):**
+
+- El flujo principal del cliente (explorar → ver plan → solicitar) y el del asesor (ingresar → ver leads → ver detalle) **existe y puede completarse**.
+- Los problemas más importantes son **botones o vistas que parecen no funcionar** (H1, H2, H11, H13) y **funciones que el asesor esperaría tener** (H12).
+- La muestra es pequeña (ver limitaciones en 9.2), por lo que las conclusiones son indicativas.
+
+### 9.9 Decisiones de ajuste
 
 Según el documento maestro: los ajustes **sencillos** se aplican antes de la entrega final; los **complejos** se planean como historias de usuario para un hipotético Sprint 4.
 
 | Hallazgo | Ajuste propuesto | Complejidad | Decisión | Estado / enlace |
 |---|---|---|---|---|
-| H1 | `[...]` | `[Baja/Alta]` | Aplicado en Sprint 3 | `[ENLACE COMMIT/PR]` |
-| H2 | `[...]` | `[Baja/Alta]` | Historia para Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H1, H2 | Hacer que «Ver planes» abra el catálogo; eliminar o enlazar correctamente «Conocer destinos». | Baja | Aplicar en Sprint 3 | `[ENLACE COMMIT/PR]` |
+| H3 | Buscar también por destino. | Baja | Aplicar en Sprint 3 | `[ENLACE]` |
+| H7, H8 | Mensajes de error por campo y confirmación que permanezca hasta que el usuario la cierre. | Baja | Aplicar en Sprint 3 | `[ENLACE]` |
+| H10, H13 | Corregir o retirar enlaces sin destino. | Baja | Aplicar en Sprint 3 | `[ENLACE]` |
+| H14, H15 | Corregir los textos de la pantalla de acceso. | Baja | Aplicar en Sprint 3 | `[ENLACE]` |
+| H11 | Implementar «Mis ventas» (o retirar el ítem hasta que exista). | Alta | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H12 | Permitir cambiar el estado del lead. | Alta | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H4 | Filtros de destino y precio en el catálogo. | Media | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H5 | Mostrar datos reales por plan (duración, hoteles, vuelos). | Alta | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H16, H17 | Guardar y mostrar el número de viajeros; calcular ingresos con el monto final. | Media | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
+| H6, H9 | Reemplazar cifras fijas por datos reales; mostrar referencia de la solicitud. | Baja/Media | Sprint 4: `[HU-XX]` | `[ENLACE ISSUE]` |
 
-**Conclusión general:** `[¿La interfaz cumple su propósito? ¿Qué tan listo está el producto para el cliente?]`
+> Ajusten la columna «Decisión» a lo que realmente alcancen a aplicar antes de la entrega.
+
+**Conclusión general:** `[¿La interfaz cumple su propósito? ¿Qué tan listo está el producto para el cliente? Sugerencia: el flujo principal funciona y es utilizable, pero requiere los ajustes priorizados para evitar confusiones.]`
 
 ---
 
 ## 10. Manual de Usuario
 
-> Dirigido al cliente final. Cada paso lleva un espacio para captura de pantalla; reemplacen cada `URL_CAPTURA_…` con la imagen correspondiente (en la wiki de GitHub se pueden arrastrar al editor). También pueden complementar con un video: 🎥 **`[VIDEO_MANUAL_DE_USUARIO]`** → `[URL_VIDEO_MANUAL]`.
+> **Manual de usuario de Vacaciones con Clase** — dirigido a los clientes de la agencia, a sus asesores comerciales y a su administrador.
+> Cada paso tiene un espacio de captura de pantalla (`URL_CAPTURA_…`): reemplácenlo por la imagen real. En la wiki de GitHub basta con arrastrar la imagen al editor y copiar el enlace que genera.
+> 🎥 **Video guía del manual:** **`[VIDEO_MANUAL_DE_USUARIO]`** → `[URL_VIDEO_MANUAL]`
 
-### 10.1 Manual del cliente (visitante del sitio)
+### 10.1 Introducción
 
-#### 1. Entrar al sitio
+**Vacaciones con Clase** es una aplicación web con dos partes:
 
-Abre `[URL_FRONTEND_DESPLEGADO]` en tu navegador, desde el computador o el celular. Verás la página de inicio con los planes destacados.
+| Parte | Para quién | Para qué sirve |
+|---|---|---|
+| **Sitio público** | Clientes potenciales | Conocer los planes turísticos y pedir que un asesor los contacte. |
+| **Portal de asesores** | Asesores comerciales | Ver las solicitudes (leads) que les llegan y consultar sus datos. |
+| **Panel de administración** | Administrador de la agencia | Crear usuarios asesores y gestionar los planes. |
 
-> 🖼️ `![Página de inicio](URL_CAPTURA_INICIO)`
+### 10.2 Requisitos y cómo ingresar
 
-#### 2. Explorar los planes
+| Requisito | Detalle |
+|---|---|
+| Dispositivo | Computador, celular o tableta. |
+| Navegador | Chrome, Edge, Firefox o Safari actualizados. |
+| Internet | Conexión activa. |
+| Dirección de la aplicación | **http://3.145.64.78:3000/** |
 
-1. En el menú superior pulsa **Planes** (o **Destinos**), o el botón de ver todos los planes en la página de inicio.
-2. Recorre las tarjetas: cada una muestra el destino, el nombre del plan y su precio de referencia.
+> 🖼️ `![Pantalla de inicio de la aplicación](URL_CAPTURA_INICIO)`
 
+---
+
+### 10.3 Manual del cliente (sitio público)
+
+#### Paso 1. Entrar al sitio
+
+Escribe la dirección de la aplicación en tu navegador. Verás la **página de inicio** con una portada, los planes destacados y una sección «¿Por qué nosotros?».
+
+> 🖼️ `![Página de inicio](URL_CAPTURA_INICIO_CLIENTE)`
+
+#### Paso 2. Ir al catálogo de planes
+
+En el menú superior pulsa **Planes** o **Destinos**. También puedes usar el enlace **Ver todos los planes →** de la sección de planes destacados. Se abrirá el **Catálogo de planes** con una tarjeta por cada plan.
+
+> 🖼️ `![Menú superior](URL_CAPTURA_MENU)`
 > 🖼️ `![Catálogo de planes](URL_CAPTURA_CATALOGO)`
 
-#### 3. Buscar un plan
+#### Paso 3. Buscar un plan
 
-Escribe en el cuadro **«Buscar destino o plan…»**. La lista se filtra mientras escribes. Para ver todo otra vez, borra el texto.
+Escribe en el cuadro **«Buscar destino o plan…»**. La lista se actualiza mientras escribes. Para ver todos los planes de nuevo, borra el texto.
+
+> 💡 Escribe una parte del **nombre del plan**; la búsqueda se hace sobre el nombre.
 
 > 🖼️ `![Búsqueda en el catálogo](URL_CAPTURA_BUSQUEDA)`
 
-#### 4. Ver el detalle de un plan
+#### Paso 4. Ver el detalle de un plan
 
-Haz clic sobre la tarjeta del plan. Allí encuentras la descripción, las fotos y la lista de lo que **incluye** el plan. Para regresar, usa **← Volver a los planes**.
+Pulsa **Ver plan →** en la tarjeta que te interese. Verás:
+
+- Las **fotos** del plan (toca una miniatura para verla más grande).
+- La **descripción** y las **experiencias incluidas**.
+- Lo que **no** incluye el plan.
+- El **precio por persona**.
+
+Para volver al catálogo pulsa **← Volver a los planes**.
 
 > 🖼️ `![Detalle de un plan](URL_CAPTURA_DETALLE_PLAN)`
 
-#### 5. Solicitar una cotización
+#### Paso 5. Pedir información o cotización
 
-1. En el detalle del plan, pulsa el botón para solicitar el plan.
-2. Completa el formulario:
-   - **Nombre completo**
-   - **Correo electrónico**
-   - **Teléfono**
-   - **Número de viajeros** (1, 2, 3-5 o 6+)
-   - **Fechas tentativas** del viaje
-   - **Observaciones** (necesidades especiales, presupuesto, etc.)
-3. Pulsa el botón de enviar.
-4. Verás un mensaje de confirmación. **Un asesor se pondrá en contacto contigo** por correo o teléfono.
+1. En el detalle del plan pulsa **«Me interesa este plan»**.
+2. Se abrirá el formulario **«¿Nos cuentas más?»**. Completa:
+
+| Campo | Qué escribir |
+|---|---|
+| **Nombre completo** (obligatorio) | Tu nombre y apellido. |
+| **Correo electrónico** (obligatorio) | Un correo válido, por ejemplo `nombre@correo.com`. |
+| **Teléfono / WhatsApp** (obligatorio) | Tu número de contacto. |
+| **Número de viajeros** | Elige entre 1, 2, 3-5 o 6+. |
+| **Fechas tentativas** | Cuándo te gustaría viajar. |
+| **Observaciones** | Necesidades especiales, presupuesto disponible o cualquier detalle. |
+
+3. Pulsa **«✈ Enviar solicitud»**.
+4. Verás el mensaje **«¡Solicitud enviada con éxito! Hemos recibido tu información.»**
+5. **Un asesor se pondrá en contacto contigo** usando el correo o el teléfono que dejaste.
 
 > 🖼️ `![Formulario de solicitud](URL_CAPTURA_FORMULARIO)`
-> 🖼️ `![Confirmación de solicitud enviada](URL_CAPTURA_CONFIRMACION)`
+> 🖼️ `![Mensaje de solicitud enviada](URL_CAPTURA_CONFIRMACION)`
 
-**¿Algo salió mal?**
+> 💡 Tu información es confidencial y no se comparte con terceros. No necesitas crear una cuenta.
+
+#### Si algo sale mal (cliente)
 
 | Situación | Qué hacer |
 |---|---|
-| Aparece «Error al enviar la solicitud» | Revisa que el correo tenga formato válido y que todos los campos obligatorios estén completos; intenta de nuevo. |
-| El plan no carga | Recarga la página; si persiste, contacta a la agencia. |
+| Aparece «Error al enviar la solicitud» | Revisa que el correo tenga el formato correcto y que los campos obligatorios estén completos; vuelve a intentarlo. |
+| La lista de planes aparece vacía o dice «Cargando destinos…» por mucho tiempo | Recarga la página. Si continúa, intenta más tarde o contacta a la agencia. |
+| La búsqueda no encuentra un destino | Prueba con el nombre del plan o borra el texto para ver todos los planes. |
+| Un botón de la portada no te lleva a ninguna parte | Usa el menú superior (**Planes** o **Destinos**). |
 
-### 10.2 Manual del asesor (portal CRM)
+---
 
-#### 1. Iniciar sesión
+### 10.4 Manual del asesor (portal de asesores)
 
-1. En la parte superior del sitio pulsa **Iniciar sesión**.
-2. Escribe tu usuario y tu contraseña (te los entrega el administrador).
-3. Pulsa **Ingresar al CRM →**.
-4. Si los datos son incorrectos verás el mensaje *«Credenciales inválidas»*.
+#### Paso 1. Iniciar sesión
 
-> 🖼️ `![Inicio de sesión de asesores](URL_CAPTURA_LOGIN)`
+1. En el menú superior del sitio pulsa **Iniciar sesión**.
+2. En **«Correo electrónico / Usuario»** escribe tu **nombre de usuario** (el que te entregó el administrador).
+3. Escribe tu **contraseña**.
+4. Pulsa **«Ingresar al CRM →»**.
+5. Si los datos no son correctos verás el mensaje *«Credenciales inválidas»*; revísalos e inténtalo de nuevo.
 
-#### 2. Conocer el Dashboard
+Para volver al sitio sin entrar, pulsa **‹ Volver al sitio**.
 
-Al entrar verás el **Dashboard**:
+> 🖼️ `![Pantalla de inicio de sesión](URL_CAPTURA_LOGIN)`
 
-| Elemento | Qué muestra |
+> Cuenta de demostración: usuario `lola.lozano`, contraseña `password123`. *(Solo para pruebas: cámbiala o elimínala antes de usar datos reales.)*
+
+#### Paso 2. Conocer el menú lateral
+
+A la izquierda verás el **Portal de asesores** con estas opciones:
+
+| Opción | Qué hace |
 |---|---|
-| Tarjetas de métricas | Nuevos leads, en contacto, cotizaciones, ventas, oportunidades perdidas e ingresos totales. |
-| Pipeline de leads | Barras con la cantidad de leads en cada etapa. |
-| Actividad reciente | Los últimos movimientos de tus leads. |
+| **Dashboard** | Resumen de tu actividad. |
+| **Leads** | Lista de tus solicitudes. El número al lado indica cuántos son **nuevos**. |
+| **Mis ventas** | *Próximamente: esta sección aún no está disponible.* |
+| **Cerrar sesión** | Sale del portal (parte inferior). |
+
+En el celular el menú aparece como una barra en la parte superior.
+
+> 🖼️ `![Menú lateral del asesor](URL_CAPTURA_SIDEBAR)`
+
+#### Paso 3. Leer el Dashboard
+
+Al entrar verás el **Dashboard** con la fecha de hoy y tres zonas:
+
+| Zona | Qué muestra |
+|---|---|
+| **Tarjetas de métricas** | Nuevos leads, en contacto, cotizaciones, ventas, oportunidades perdidas e ingresos totales. |
+| **Pipeline de leads** | Una barra por cada etapa, con la cantidad de leads. |
+| **Actividad reciente** | Tus leads más recientes con su estado. |
 
 > 🖼️ `![Dashboard del asesor](URL_CAPTURA_DASHBOARD)`
 
-#### 3. Ver tus leads
+#### Paso 4. Ver tus leads
 
-1. En el menú lateral pulsa **Leads**. El número junto al nombre indica cuántos leads **nuevos** tienes.
-2. La tabla muestra cliente, plan, fecha y estado. Los leads nuevos aparecen **resaltados en azul y en negrita**.
+1. Pulsa **Leads** en el menú lateral.
+2. Arriba verás cuántos leads tienes en total y **cuántos nuevos sin atender**.
+3. La tabla tiene las columnas **Cliente**, **Plan**, **Fecha** y **Estado**.
+4. Los **leads nuevos** aparecen **resaltados** (borde azul, nombre en negrita y un punto azul).
 
 > 🖼️ `![Lista de leads](URL_CAPTURA_LEADS)`
 
-**Estados de un lead**
+**Significado de los estados**
 
 | Estado | Significado |
 |---|---|
-| Nuevo | Acaba de llegar; aún no se ha contactado. |
-| Contactado | Ya hablaste con el cliente. |
-| En negociación | Se envió cotización / se está negociando. |
-| Venta realizada | El cliente compró. |
-| Oportunidad perdida | El cliente no compró. |
+| **Nuevo** | Acaba de llegar; todavía no se ha contactado al cliente. |
+| **Contactado** | Ya hablaste con el cliente. |
+| **En negociación** | Se está cotizando o negociando. |
+| **Venta realizada** | El cliente compró. |
+| **Oportunidad perdida** | El cliente no compró. |
 
-#### 4. Buscar un lead
+#### Paso 5. Buscar y filtrar leads
 
-Usa la barra de búsqueda sobre la tabla: escribe el **nombre, correo, teléfono o plan**. Los resultados se filtran automáticamente.
+- **Buscar:** escribe en la barra de búsqueda el **nombre, correo, teléfono o plan**. La tabla se filtra mientras escribes.
+- **Filtrar por estado:** usa el desplegable **«Todos los estados»** y elige, por ejemplo, *Nuevo*.
 
 > 🖼️ `![Búsqueda de leads](URL_CAPTURA_BUSQUEDA_LEADS)`
+> 🖼️ `![Filtro por estado](URL_CAPTURA_FILTRO_ESTADO)`
 
-#### 5. Ver el detalle de un lead
+#### Paso 6. Ver el detalle de un lead
 
-Haz clic sobre cualquier fila. Verás tres tarjetas:
+Pulsa sobre cualquier fila. Verás el nombre del cliente, su estado y la fecha de recepción, y tres tarjetas:
 
-- **Cliente:** nombre, correo y teléfono (haz clic para escribir un correo o llamar), y desde cuándo es cliente.
-- **Plan de interés:** plan, destino, precio de referencia y qué incluye.
-- **Solicitud:** presupuesto del cliente, fechas tentativas y observaciones.
+| Tarjeta | Contenido |
+|---|---|
+| **Cliente** | Nombre, correo y teléfono (pulsa el correo para escribirle o el teléfono para llamarlo), y desde cuándo es cliente. |
+| **Plan de interés** | Plan, destino, precio de referencia y qué incluye. |
+| **Solicitud** | Presupuesto del cliente, fechas tentativas y observaciones. |
 
-Para volver a la lista pulsa **← Volver a leads**.
+Para regresar a la lista pulsa **← Volver a leads**.
 
 > 🖼️ `![Detalle de un lead](URL_CAPTURA_DETALLE_LEAD)`
 
-#### 6. Cerrar sesión
+> ℹ️ En esta versión el estado del lead **no se cambia desde la aplicación**; es una función prevista para la próxima versión.
 
-Al final del menú lateral pulsa **Cerrar sesión**. Haz esto siempre que uses un computador compartido.
+#### Paso 7. Cerrar sesión
+
+Pulsa **Cerrar sesión** al final del menú lateral. Hazlo siempre que uses un computador compartido.
 
 > 🖼️ `![Cerrar sesión](URL_CAPTURA_LOGOUT)`
 
-### 10.3 Manual del administrador
+#### Si algo sale mal (asesor)
 
-El administrador gestiona usuarios y contenido desde `[URL_BACKEND_DESPLEGADO]/admin/`.
+| Situación | Qué hacer |
+|---|---|
+| «Credenciales inválidas» | Verifica usuario y contraseña (usa el nombre de usuario, no el correo). Si los olvidaste, pide al administrador que los restablezca. |
+| Aparece «No se encontró sesión activa» | Cierra sesión y vuelve a ingresar. |
+| No ves leads | Puede que aún no tengas leads asignados. Pide al administrador que confirme que tu perfil de asesor existe y está disponible. |
+| «Este lead no existe o no está asignado a ti» | Solo puedes ver los leads asignados a tu cuenta. |
+| «Mis ventas» no abre nada | Esa sección aún no está disponible. |
+
+---
+
+### 10.5 Manual del administrador
+
+El administrador gestiona usuarios y contenido desde el panel de administración, con una cuenta de superusuario.
+
+#### Entrar al panel
+
+Abre `[URL_PANEL_ADMIN]` e ingresa con la cuenta de administrador.
+
+> 🖼️ `![Inicio de sesión del panel de administración](URL_CAPTURA_ADMIN_LOGIN)`
+
+#### Tareas frecuentes
 
 | Tarea | Cómo hacerla |
 |---|---|
-| Crear un asesor | **Users → Add user** (crear usuario) y luego **Asesors → Add asesor**, vinculándolo al usuario. |
-| Marcar a un asesor como no disponible | **Asesors →** desmarcar *Disponible*. |
-| Crear o editar un plan | **Plans → Add plan** (título, descripción, destino, precio de referencia, qué incluye). |
-| Ocultar un plan del catálogo | Editar el plan y desmarcar *Activo*. |
-| Revisar clientes, leads y ventas | Secciones **Clientes**, **Leads** y **Ventas**. |
+| **Crear un asesor** | 1) **Users → Add user**: crea el usuario con nombre de usuario y contraseña. 2) **Asesors → Add asesor**: elige ese usuario y deja marcado *Disponible*. |
+| **Poner a un asesor como no disponible** | **Asesors →** abre el asesor y desmarca *Disponible*. |
+| **Crear un plan** | **Plans → Add plan**: título, descripción, destino, precio de referencia y qué incluye. |
+| **Ocultar un plan del catálogo** | Abre el plan y desmarca *Activo*. |
+| **Revisar clientes, leads y ventas** | Secciones **Clientes**, **Leads** y **Ventas**. |
 
 > 🖼️ `![Panel de administración](URL_CAPTURA_ADMIN)`
+> 🖼️ `![Crear un asesor](URL_CAPTURA_ADMIN_ASESOR)`
+> 🖼️ `![Crear un plan](URL_CAPTURA_ADMIN_PLAN)`
 
-### 10.4 Preguntas frecuentes
+> `[CONFIRMAR: URL EXACTA DEL PANEL. Como la API no tiene URL propia, verifiquen si el panel se alcanza desde la IP pública (puerto 8000) o solo desde la instancia.]`
+
+---
+
+### 10.6 Glosario
+
+| Término | Significado |
+|---|---|
+| **Lead** | Solicitud de un cliente interesado en un plan; es una oportunidad de venta. |
+| **Plan** | Paquete turístico que ofrece la agencia. |
+| **Pipeline** | Las etapas por las que pasa un lead hasta cerrarse. |
+| **Asesor** | Persona de la agencia a quien se le asigna el lead. |
+| **Dashboard** | Pantalla con el resumen de tu actividad. |
+
+### 10.7 Preguntas frecuentes
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿Debo registrarme para pedir una cotización? | No. Solo llenas el formulario del plan. |
-| ¿Quién me contacta? | Un asesor de la agencia, a los datos que dejaste. |
-| Olvidé mi contraseña de asesor | Solicita al administrador que la restablezca desde el panel de administración. |
-| No veo leads en mi cuenta | Puede que aún no tengas leads asignados. Confirma con el administrador que tu perfil de asesor esté creado y disponible. |
+| ¿Necesito registrarme para pedir información? | No. Solo completas el formulario del plan. |
+| ¿Quién me contacta? | Un asesor de la agencia, con los datos que dejaste. |
+| ¿Se puede usar desde el celular? | Sí, el sitio y el portal se adaptan a pantallas pequeñas. |
+| ¿Puedo pedir información de varios planes? | Sí, envía una solicitud por cada plan. |
+| ¿Mis datos están seguros? | La información de contacto solo la ven la agencia y el asesor asignado. |
+
+### 10.8 Contacto y soporte
+
+| Canal | Dato |
+|---|---|
+| Correo de la agencia | info@vacacionesconclase.com |
+| Soporte técnico del sistema | `[CORREO O TELÉFONO DEL EQUIPO]` |
 
 ---
 
@@ -834,73 +1024,54 @@ El administrador gestiona usuarios y contenido desde `[URL_BACKEND_DESPLEGADO]/a
 
 | Ítem | Detalle |
 |---|---|
-| Proveedor de nube | `[AWS / Azure / GCP / Render / Railway / DigitalOcean / Fly.io …]` |
-| Tipo de despliegue | `[Manual / Automático (CI/CD)]` |
-| URL del frontend | `[URL_FRONTEND_DESPLEGADO]` |
-| URL de la API | `[URL_BACKEND_DESPLEGADO]/api/` |
-| Base de datos | PostgreSQL `[administrada por el proveedor / contenedor con volumen persistente]` |
-| HTTPS | `[SÍ — certificado de ...]` |
+| Proveedor de nube | **AWS** (instancia EC2) |
+| Tipo de despliegue | **Manual**, con contenedores Docker y Docker Compose |
+| URL de la aplicación | **http://3.145.64.78:3000/** |
+| URL de la API | Sin URL independiente: el backend corre contenerizado junto al frontend en la misma instancia y la aplicación se consume a través del frontend |
+| Base de datos | PostgreSQL 16 en contenedor, con volumen persistente `postgres_data` |
+| Rama desplegada | `despliegue` |
+| HTTPS / dominio | No (acceso por IP y puerto) — `[CONFIRMAR]` |
+| Tipo de instancia / región | `[EJ. t3.small · us-east-2]` |
 | Fecha de despliegue | `[FECHA]` |
-| Responsable | `[NOMBRE]` |
+| Responsables | `[NOMBRES]` |
 
 > 🖼️ `![Aplicación desplegada](URL_CAPTURA_APP_DESPLEGADA)`
-> 🖼️ `![Panel del proveedor de nube con los servicios en ejecución](URL_CAPTURA_PANEL_NUBE)`
+> 🖼️ `![Instancia EC2 en la consola de AWS](URL_CAPTURA_EC2)`
+> 🖼️ `![Grupo de seguridad con los puertos abiertos](URL_CAPTURA_SECURITY_GROUP)`
 
 ### 11.2 Arquitectura de despliegue
 
 ```
- Internet ──HTTPS──▶  [Frontend: Nginx + build de React]  ──HTTPS──▶ [Backend: Gunicorn + Django] ──▶ [PostgreSQL]
-                           contenedor `frontend`                         contenedor `backend`             `db` / servicio administrado
+ Internet ──HTTP :3000──▶ ┌────────────────────────── Instancia AWS EC2 ──────────────────────────┐
+                          │  [frontend: Nginx + build de React]                                    │
+                          │            │                                                           │
+                          │            ▼                                                           │
+                          │  [backend: Gunicorn + Django]  ──▶  [db: PostgreSQL + volumen]         │
+                          └────────────────────────────────────────────────────────────────────────┘
+                                         Docker Compose
 ```
-
-Imágenes (definidas en los `Dockerfile` del repositorio):
 
 | Servicio | Imagen base | Qué hace |
 |---|---|---|
-| `frontend` | `node:20-alpine` (build) → `nginx:alpine` | Compila con `npm run build` y sirve los estáticos en el puerto 80. |
+| `frontend` | `node:20-alpine` (compilación) → `nginx:alpine` | Compila con `npm run build` y sirve los estáticos en el puerto 80 (publicado como 3000). |
 | `backend` | `python:3.12-slim` | Instala dependencias, ejecuta `collectstatic` y sirve con **Gunicorn** en el puerto 8000. |
-| `db` | `postgres:16-alpine` | Base de datos con volumen `postgres_data`. |
+| `db` | `postgres:16-alpine` | Base de datos con volumen persistente. |
 
-### 11.3 Ajustes de configuración requeridos para producción
+### 11.3 Procedimiento de despliegue paso a paso
 
-> ⚠️ **Importante.** En el estado actual del repositorio estos puntos están configurados para desarrollo local y **deben cambiarse antes de que la app funcione en una nube pública**. Marquen cada uno cuando esté hecho y describan cómo lo resolvieron.
+**Resumen del proceso seguido:** contenerizar con Docker → crear el archivo `docker-compose.yml` → levantar una instancia EC2 → desplegar desde la rama `despliegue` en una máquina virtual recién iniciada.
 
-| # | Qué cambiar | Dónde está hoy | Qué hacer | Hecho |
-|---|---|---|---|---|
-| 1 | URL de la API en el frontend | Está escrita fija como `http://127.0.0.1:8000` / `http://localhost:8000` en `api/leads.js`, `api/planes.js`, `pages/Home.jsx`, `pages/Dashboard.jsx`, `pages/LeadsBoard.jsx`, `components/common/Login.jsx` y `components/client/Form.jsx` | Centralizarla en una constante que lea `import.meta.env.VITE_API_URL` (el `Dockerfile` del frontend ya recibe `VITE_API_URL` como argumento de *build*) | `[ ]` |
-| 2 | `ALLOWED_HOSTS` | `ALLOWED_HOSTS = []` | Incluir el dominio/IP del backend | `[ ]` |
-| 3 | `DEBUG` | `DEBUG = True` | `False` en producción | `[ ]` |
-| 4 | `SECRET_KEY` | Escrita dentro de `settings.py` | Leerla de una variable de entorno y **rotarla** (la actual ya está en el repositorio) | `[ ]` |
-| 5 | Credenciales de base de datos | `mi_db / admin / password123` y host `db` fijos en `settings.py` y `docker-compose.yml` | Leerlas de variables de entorno / secretos del proveedor y usar una contraseña fuerte | `[ ]` |
-| 6 | CORS | `CORS_ALLOWED_ORIGINS` solo incluye `localhost` | Agregar la URL pública del frontend | `[ ]` |
-| 7 | CSRF para el admin | No configurado | Definir `CSRF_TRUSTED_ORIGINS` con las URL `https://…` | `[ ]` |
-| 8 | HTTPS | — | Activar HTTPS en el proveedor (o un proxy inverso con certificado) | `[ ]` |
-| 9 | Datos iniciales | — | Ejecutar `migrate` y crear el superusuario; `seed_db` **solo** si se quiere data de demostración | `[ ]` |
+**Paso 1 — Contenerizar la aplicación**
 
-### 11.4 Variables de entorno
+Se crearon un `Dockerfile` para el backend (Python 3.12 + Gunicorn) y otro para el frontend (compilación con Node y servidor Nginx), y un `docker-compose.yml` que define los tres servicios (`db`, `backend`, `frontend`).
 
-| Variable | Servicio | Descripción | Ejemplo |
-|---|---|---|---|
-| `VITE_API_URL` | frontend (build) | URL pública del backend | `https://api.ejemplo.com` |
-| `SECRET_KEY` | backend | Llave secreta de Django | `[valor aleatorio largo]` |
-| `DEBUG` | backend | Modo depuración | `False` |
-| `ALLOWED_HOSTS` | backend | Hosts permitidos | `api.ejemplo.com` |
-| `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT` | backend | Conexión a PostgreSQL | `[...]` |
-| `CORS_ALLOWED_ORIGINS` | backend | Origen(es) del frontend | `https://app.ejemplo.com` |
+**Paso 2 — Crear y preparar la instancia EC2**
 
-> Ajusten esta tabla a los nombres que finalmente use el código.
+1. Crear una instancia EC2 (`[TIPO / SISTEMA OPERATIVO / REGIÓN]`).
+2. Configurar el grupo de seguridad para permitir el acceso entrante por el puerto **3000** (aplicación) y **22** (SSH) `[Y 8000 SI SE EXPONE LA API]`.
+3. Conectarse por SSH e instalar Git, Docker y Docker Compose.
 
-### 11.5 Procedimiento de despliegue paso a paso
-
-> Documenten aquí **lo que realmente hicieron**. La siguiente plantilla corresponde a un despliegue **manual con Docker Compose en una máquina virtual**; si usaron un servicio gestionado (Render, Railway, etc.) o CI/CD, adapten los pasos.
-
-**Paso 1 — Preparar la máquina / servicio en la nube**
-
-1. Crear la instancia (`[TIPO / REGIÓN / SISTEMA OPERATIVO]`).
-2. Abrir los puertos necesarios (80/443 y, si aplica, 8000) en el firewall o *security group*.
-3. Instalar Docker y Docker Compose.
-
-**Paso 2 — Obtener el código**
+**Paso 3 — Obtener el código desde la rama `despliegue`**
 
 ```bash
 git clone https://github.com/myripyesid/vacaciones-con-clase.git
@@ -908,11 +1079,7 @@ cd vacaciones-con-clase
 git checkout despliegue
 ```
 
-**Paso 3 — Configurar variables de entorno**
-
-Crear el archivo de variables (`.env`) con los valores de la [[sección 11.4](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#114-variables-de-entorno)](#114-variables-de-entorno). **No lo subas al repositorio.**
-
-**Paso 4 — Construir y levantar los servicios**
+**Paso 4 — Construir y levantar los contenedores**
 
 ```bash
 docker compose up -d --build
@@ -923,36 +1090,61 @@ docker compose up -d --build
 ```bash
 docker compose exec backend python manage.py migrate
 docker compose exec backend python manage.py createsuperuser
-# Opcional (solo datos de demostración):
-docker compose exec backend python manage.py seed_db --total 30
+docker compose exec backend python manage.py seed_db --total 30   # datos de demostración
 ```
 
-**Paso 6 — Configurar dominio y HTTPS**
+**Paso 6 — Crear el usuario asesor de demostración**
 
-`[DESCRIBIR: dominio, DNS, certificado (Let's Encrypt / del proveedor), proxy inverso]`
+`[DESCRIBIR CÓMO SE CREÓ lola.lozano: desde seed_db o desde el panel de administración]`
 
 **Paso 7 — Verificar**
 
 | Verificación | Cómo | Resultado |
 |---|---|---|
-| El frontend carga | Abrir `[URL_FRONTEND_DESPLEGADO]` | `[OK]` |
-| La API responde | `curl [URL_BACKEND_DESPLEGADO]/api/planes/` devuelve JSON | `[OK]` |
+| El frontend carga | Abrir `http://3.145.64.78:3000/` | `[OK]` |
+| Los planes se muestran | Entrar al catálogo | `[OK]` |
 | El login funciona | Iniciar sesión con la cuenta de demo | `[OK]` |
-| Una solicitud llega al CRM | Enviar solicitud y verla en «Leads» | `[OK]` |
+| Una solicitud llega al CRM | Enviar una solicitud y verla en «Leads» | `[OK]` |
+| Acceso desde otra red | Abrir la URL desde un celular con datos móviles | `[OK]` |
 
-### 11.6 Operación, actualizaciones y recuperación
+### 11.4 Seguridad y resiliencia del despliegue manual
+
+| Aspecto | Estado |
+|---|---|
+| Acceso a la instancia | Por SSH con llave `[CONFIRMAR]`. |
+| Puertos abiertos | Solo los necesarios en el grupo de seguridad `[CONFIRMAR]`. |
+| Datos persistentes | La base de datos usa un volumen de Docker que sobrevive a reinicios de contenedores. |
+| Reinicio ante fallos | `[CONFIRMAR si se añadió «restart: unless-stopped» en docker-compose.yml]` |
+| Secretos | `[CONFIRMAR: ¿se movieron SECRET_KEY y contraseña de la base de datos a variables de entorno?]` |
+| HTTPS | **Pendiente** (hoy el acceso es HTTP por IP). |
+| IP pública | Puede cambiar si la instancia se detiene y se vuelve a iniciar; la mitigación es asociar una **IP elástica**. |
+
+> ⚠️ **Puntos de configuración a revisar en el código** (en la copia del repositorio revisada, `settings.py` tenía `DEBUG = True`, `ALLOWED_HOSTS = []`, la `SECRET_KEY` y la contraseña de la base de datos escritas en el código, y CORS solo para `localhost`). Marquen cuáles ya se corrigieron y cómo:
+
+| # | Punto | Estado |
+|---|---|---|
+| 1 | `DEBUG = False` en producción | `[Hecho/Pendiente]` |
+| 2 | `ALLOWED_HOSTS` con la IP o el dominio | `[Hecho/Pendiente]` |
+| 3 | `SECRET_KEY` y credenciales de la base fuera del repositorio (y rotadas) | `[Hecho/Pendiente]` |
+| 4 | CORS y `CSRF_TRUSTED_ORIGINS` con la URL pública | `[Hecho/Pendiente]` |
+| 5 | URL de la API en el frontend configurable (`VITE_API_URL`) en lugar de `localhost` | `[Hecho/Pendiente]` |
+| 6 | HTTPS y dominio propio | `[Hecho/Pendiente]` |
+
+### 11.5 Operación, actualizaciones y recuperación
 
 | Tema | Procedimiento |
 |---|---|
 | Actualizar la app | `git pull` → `docker compose up -d --build` → `docker compose exec backend python manage.py migrate` |
 | Ver logs | `docker compose logs -f` |
 | Reiniciar | `docker compose restart` |
-| Respaldo de la base de datos | `docker compose exec db pg_dump -U <usuario> <base> > respaldo.sql` (`[FRECUENCIA]`) |
-| Restaurar | `cat respaldo.sql \| docker compose exec -T db psql -U <usuario> <base>` |
+| Detener | `docker compose down` (conserva datos) · `docker compose down -v` (**borra** la base de datos) |
+| Respaldo de la base de datos | `docker compose exec db pg_dump -U admin mi_db > respaldo.sql` |
+| Restaurar | `cat respaldo.sql \| docker compose exec -T db psql -U admin mi_db` |
 | Revertir un despliegue fallido | `git checkout <commit-anterior>` y volver a construir |
-| Qué hacer si cae un servicio | `[DEFINIR: reinicio automático, alertas, responsable]` |
 
-> Si usaron despliegue **automático**: describan el pipeline (GitHub Actions u otro), sus disparadores, cómo se manejan los secretos y por qué es mantenible y escalable. Si fue **manual**: expliquen qué lo hace seguro (secretos fuera del repo, HTTPS, firewall) y resiliente (respaldos, reinicio automático, procedimiento de reversión).
+### 11.6 Mejora prevista: despliegue automático
+
+Para el Sprint 4 se propone un *pipeline* con GitHub Actions que, al integrar a la rama `despliegue`, ejecute las pruebas y el lint, y actualice la instancia por SSH. Eso reduciría los errores manuales y haría el proceso repetible.
 
 ### 11.7 Enlace en el README
 
@@ -961,8 +1153,7 @@ El documento maestro exige el enlace de la aplicación **también en el README**
 ```markdown
 ## 🌐 Aplicación desplegada
 
-- **App:** [URL_FRONTEND_DESPLEGADO](URL_FRONTEND_DESPLEGADO)
-- **API:** [URL_BACKEND_DESPLEGADO/api/](URL_BACKEND_DESPLEGADO/api/)
+- **App:** [http://3.145.64.78:3000/](http://3.145.64.78:3000/)
 - **Wiki:** [ENLACE_WIKI](ENLACE_WIKI)
 ```
 
@@ -979,7 +1170,7 @@ El documento maestro exige el enlace de la aplicación **también en el README**
 | 1. Contexto | Problema del cliente y *sprint goal* | `[2 min]` | `[...]` |
 | 2. Avances | Demo del flujo completo: el cliente cotiza → el asesor lo ve y revisa su detalle | `[5 min]` | `[...]` |
 | 3. Validación | Qué aprendimos con las pruebas de usabilidad | `[2 min]` | `[...]` |
-| 4. Entrega | Aplicación desplegada y manual de usuario | `[2 min]` | `[...]` |
+| 4. Entrega | Aplicación desplegada en AWS y manual de usuario | `[2 min]` | `[...]` |
 | 5. Deudas | Lo prometido que quedó pendiente ([[sección 13](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#13-deuda-t%C3%A9cnica-y-plan-para-un-hipot%C3%A9tico-sprint-4)](#13-deuda-técnica-y-plan-para-un-hipotético-sprint-4)) y próximos pasos | `[2 min]` | `[...]` |
 
 Diapositivas: `[ENLACE]` · Grabación de la review: `[ENLACE]`
@@ -989,7 +1180,7 @@ Diapositivas: `[ENLACE]` · Grabación de la review: `[ENLACE]`
 | Área | Qué se muestra | Guion |
 |---|---|---|
 | **Desarrollo de código** | Demo de las funcionalidades del MVP del Sprint 3 | Flujo cliente (catálogo → detalle → solicitud) y flujo asesor (login → dashboard → leads → búsqueda → detalle). |
-| **Despliegue** | Acceso a la aplicación desplegada | Abrir `[URL_FRONTEND_DESPLEGADO]` y mostrar el panel del proveedor. |
+| **Despliegue** | Acceso a la aplicación desplegada | Abrir http://3.145.64.78:3000/ y mostrar la instancia en la consola de AWS. |
 | **Caso de Negocio** | Resumen de la actualización | Viabilidad técnica, operativa y económica; conclusión ([[sección 6](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#6-caso-de-negocio--versi%C3%B3n-final)](#6-caso-de-negocio--versión-final)). |
 | **Pruebas de usabilidad** | Resumen de resultados | Participantes, métricas, hallazgos y ajustes ([[sección 9](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#9-resultados-de-las-pruebas-de-usabilidad)](#9-resultados-de-las-pruebas-de-usabilidad)). |
 | **Manual de usuario** | Demostración interactiva | Recorrer el manual con la aplicación abierta ([[sección 10](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#10-manual-de-usuario)](#10-manual-de-usuario)). |
@@ -999,6 +1190,8 @@ Diapositivas: `[ENLACE]` · Grabación de la review: `[ENLACE]`
 ## 13. Deuda técnica y plan para un hipotético Sprint 4
 
 ### 13.1 Funcionalidad pendiente o incompleta
+
+> Los hallazgos de usabilidad H1–H17 de la [[sección 9.7](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#97-problemas-de-usabilidad-identificados)](#97-problemas-de-usabilidad-identificados) también alimentan esta lista; las decisiones por hallazgo están en la [[sección 9.9](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#99-decisiones-de-ajuste)](#99-decisiones-de-ajuste).
 
 | Elemento | Situación actual | Propuesta |
 |---|---|---|
@@ -1014,7 +1207,7 @@ Diapositivas: `[ENLACE]` · Grabación de la review: `[ENLACE]`
 
 | Elemento | Propuesta |
 |---|---|
-| Configuración de producción (secretos, `DEBUG`, hosts, CORS) | Ver [[sección 11.3](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#113-ajustes-de-configuraci%C3%B3n-requeridos-para-producci%C3%B3n)](#113-ajustes-de-configuración-requeridos-para-producción). |
+| Configuración de producción (secretos, `DEBUG`, hosts, CORS) | Ver [[sección 11.4](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#114-seguridad-y-resiliencia-del-despliegue-manual)](#114-seguridad-y-resiliencia-del-despliegue-manual). |
 | URL de la API duplicada en varios archivos | Una sola constante basada en `VITE_API_URL`. |
 | Endpoints duplicados (`/solicitudes/` y `/leads/`) | Dejar uno solo. |
 | Cobertura de pruebas | Planes y creación de solicitudes en el backend; pruebas de componentes en el frontend. |
