@@ -1,33 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Vacaciones con Clase — Wiki Sprint 3 (Producto Final)</h1>
-<blockquote>
-<p><strong>Proyecto Integrador 2 · Entrega Sprint 3</strong>
-Plataforma web para que una agencia de viajes publique su catálogo de planes turísticos, capture solicitudes de clientes (leads) y permita a sus asesores gestionarlas en un CRM interno.</p>
-</blockquote>
-<blockquote>
-<p>📌 <strong>Cómo usar este documento:</strong> todo lo que está entre <code>[CORCHETES EN MAYÚSCULAS]</code> es un <em>placeholder</em> que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio y de la información entregada por el equipo.</p>
-</blockquote>
-<hr>
-<h2>Tabla de contenido</h2>
-<ol>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#1-informaci%C3%B3n-general-y-enlaces">Información general y enlaces</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#2-resumen-del-sprint-3">Resumen del Sprint 3</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#3-producto-de-software-mvp">Producto de software (MVP)</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#4-backlog-y-cierre-del-sprint">Backlog y cierre del Sprint</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#5-evidencias-de-las-ceremonias">Evidencias de las ceremonias</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#6-caso-de-negocio--versi%C3%B3n-final">Caso de Negocio — versión final</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#7-casos-de-prueba-dise%C3%B1ados-y-ejecutados">Casos de prueba diseñados y ejecutados</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#8-pruebas-autom%C3%A1ticas-de-software">Pruebas automáticas de software</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#9-resultados-de-las-pruebas-de-usabilidad">Resultados de las pruebas de usabilidad</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#10-manual-de-usuario">Manual de Usuario</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#11-despliegue-de-la-aplicaci%C3%B3n">Despliegue de la aplicación</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#12-sustentaci%C3%B3n">Sustentación</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#13-deuda-t%C3%A9cnica-y-plan-para-un-hipot%C3%A9tico-sprint-4">Deuda técnica y plan para un hipotético Sprint 4</a></li>
-<li><a href="https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#14-checklist-de-entrega">Checklist de entrega</a></li>
-</ol>
-<hr>
-<h2>1. Información general y enlaces</h2>
+
 
 Ítem | Detalle
 -- | --
@@ -47,26 +20,6 @@ Sprint Goal | Despliegue, pruebas unitarias y de usabilidad
 
 > 📌 **Cómo usar este documento:** todo lo que está entre `[CORCHETES EN MAYÚSCULAS]` es un *placeholder* que el equipo debe reemplazar (nombres, fechas, enlaces, videos, capturas, datos reales de las pruebas). El resto está redactado a partir del código del repositorio y de la información entregada por el equipo.
 
----
-
-## Tabla de contenido
-
-1. [[Información general y enlaces](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#1-informaci%C3%B3n-general-y-enlaces)](#1-información-general-y-enlaces)
-2. [[Resumen del Sprint 3](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#2-resumen-del-sprint-3)](#2-resumen-del-sprint-3)
-3. [[Producto de software (MVP)](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#3-producto-de-software-mvp)](#3-producto-de-software-mvp)
-4. [[Backlog y cierre del Sprint](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#4-backlog-y-cierre-del-sprint)](#4-backlog-y-cierre-del-sprint)
-5. [[Evidencias de las ceremonias](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#5-evidencias-de-las-ceremonias)](#5-evidencias-de-las-ceremonias)
-6. [[Caso de Negocio — versión final](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#6-caso-de-negocio--versi%C3%B3n-final)](#6-caso-de-negocio--versión-final)
-7. [[Casos de prueba diseñados y ejecutados](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#7-casos-de-prueba-dise%C3%B1ados-y-ejecutados)](#7-casos-de-prueba-diseñados-y-ejecutados)
-8. [[Pruebas automáticas de software](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#8-pruebas-autom%C3%A1ticas-de-software)](#8-pruebas-automáticas-de-software)
-9. [[Resultados de las pruebas de usabilidad](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#9-resultados-de-las-pruebas-de-usabilidad)](#9-resultados-de-las-pruebas-de-usabilidad)
-10. [[Manual de Usuario](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#10-manual-de-usuario)](#10-manual-de-usuario)
-11. [[Despliegue de la aplicación](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#11-despliegue-de-la-aplicaci%C3%B3n)](#11-despliegue-de-la-aplicación)
-12. [[Sustentación](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#12-sustentaci%C3%B3n)](#12-sustentación)
-13. [[Deuda técnica y plan para un hipotético Sprint 4](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#13-deuda-t%C3%A9cnica-y-plan-para-un-hipot%C3%A9tico-sprint-4)](#13-deuda-técnica-y-plan-para-un-hipotético-sprint-4)
-14. [[Checklist de entrega](https://claude.ai/chat/e043a2e9-8e20-467d-bf35-6ab2d1ab5543#14-checklist-de-entrega)](#14-checklist-de-entrega)
-
----
 
 ## 1. Información general y enlaces
 
