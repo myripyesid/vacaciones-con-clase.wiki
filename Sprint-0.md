@@ -20,10 +20,10 @@ En caso de que haya despliegue:
 | Miembros del equipo | Rol |
 | ------------ | ------------ |
 | Marbin Rivera | Scrum Master, Backend      |
-| Juan Esteban Peña Rojas     | Por definir     |
-| Diego Sandoval | Por Definir |
-| Juan Jose Restrepo | Por definir
-| Camilo Moreno | Por definir |
+| Juan Esteban Peña Rojas     | Front     |
+| Diego Sandoval | Product Owner |
+| Juan Jose Restrepo | Backend |
+| Camilo Moreno | Frontend |
 
 ## Público objetivo y contexto
 |Usuarios | Usos | 
